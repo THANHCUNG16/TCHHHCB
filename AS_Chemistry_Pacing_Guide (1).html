@@ -1,0 +1,3017 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="carbon">
+  <title>Cambridge AS Chemistry (9701) — Luyện tập Alkane &amp; Alkene (120 câu)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Carbon) */
+      --background: #ffffff;
+      --surface-container-low: #f4f4f4;
+      --surface-container: #f4f4f4;
+      --surface-container-high: #e0e0e0;
+
+      /* Ink */
+      --on-surface: #161616;
+      --on-surface-variant: #525252;
+
+      /* Rules */
+      --outline: #8d8d8d;
+      --outline-variant: #e0e0e0;
+
+      /* Accents */
+      --primary: #0f62fe;
+      --on-primary: #ffffff;
+      --primary-container: #d0e2ff;
+      --on-primary-container: #161616;
+      --secondary: #6f6f6f;
+      --tertiary: #198038;
+      --error: #da1e28;
+      --on-error: #ffffff;
+
+      /* Semantic & Data */
+      --positive: #198038;
+      --positive-bg: #defbe6;
+      --warning: #b28600;
+      --warning-bg: #fdf6dd;
+      --error-bg: #fff1f1;
+      --focus: #0f62fe;
+
+      --data-1: #0f62fe;
+      --data-2: #6929c4;
+      --data-3: #005d5d;
+      --data-4: #9f1853;
+      --data-context: #8d8d8d;
+
+      /* Fonts */
+      --font-headline: 'IBM Plex Sans', sans-serif;
+      --font-body: 'IBM Plex Sans', sans-serif;
+      --font-label: 'IBM Plex Mono', monospace;
+
+      /* Type Scale (Focused Tool) */
+      --display-size: clamp(1.625rem, 1.35rem + 1.1vw, 2.25rem);
+      --headline-size: clamp(1.1875rem, 1.05rem + 0.45vw, 1.4375rem);
+      --subhead-size: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Shape */
+      --rounded: 0.125rem;
+      --rounded-lg: 0.25rem;
+      --rounded-full: 0.75rem;
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+
+      /* Style effects */
+      --shadow-1: 0 2px 6px rgb(0 0 0 / 0.1);
+      --shadow-2: 0 4px 12px rgb(0 0 0 / 0.12);
+      --rule: 1px solid var(--outline-variant);
+      --field-rule: 1px solid var(--outline);
+      --indicator: 2px solid var(--primary);
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1240px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Header / Masthead */
+    .app-header {
+      border-bottom: var(--rule);
+      padding-bottom: var(--space-md);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--space-md);
+      align-items: end;
+    }
+    .eyebrow {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-xs) 0;
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+    .tag-pill {
+      display: inline-flex;
+      align-items: center;
+      height: 24px;
+      padding: 0 var(--space-sm);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-radius: var(--rounded-full);
+      font-family: var(--font-body);
+      font-size: var(--label-size);
+      font-weight: 500;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .headline {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 300;
+      line-height: 1.18;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .headline strong { font-weight: 600; }
+    .subtitle {
+      margin: var(--space-xs) 0 0 0;
+      color: var(--on-surface-variant);
+      font-size: var(--body-size);
+      max-width: 68ch;
+    }
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: end;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: 0;
+      font-size: var(--body-size);
+      font-weight: 400;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: color-mix(in srgb, var(--primary), var(--on-surface) 22%);
+    }
+    .btn-secondary {
+      background: var(--background);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .btn-ghost {
+      background: var(--surface-container);
+      color: var(--on-surface);
+      border-color: var(--outline-variant);
+    }
+    .btn-ghost:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+    .btn-danger-ghost {
+      background: var(--background);
+      color: var(--error);
+      border-color: var(--error);
+    }
+    .btn-danger-ghost:hover:not(:disabled) {
+      background: var(--error-bg);
+    }
+
+    /* Student bar & KPI summary */
+    .top-workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+      gap: var(--space-md);
+      align-items: stretch;
+    }
+    .layer {
+      background: var(--surface-container);
+      padding: var(--space-md);
+      border-radius: 0;
+    }
+    .layer-nested {
+      background: var(--surface-container-high);
+      padding: var(--space-sm) var(--space-md);
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      font-family: var(--font-label);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .carbon-input, .carbon-select {
+      height: 44px;
+      background: var(--background);
+      border: 0;
+      border-bottom: var(--field-rule);
+      padding: 0 var(--space-md);
+      font-size: var(--body-size);
+      color: var(--on-surface);
+      border-radius: 0;
+      width: 100%;
+    }
+    .carbon-input:focus, .carbon-select:focus {
+      outline: 2px solid var(--focus);
+      outline-offset: -2px;
+    }
+    .save-status {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin-top: var(--space-sm);
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .save-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--positive);
+      display: inline-block;
+    }
+
+    /* KPI Tiles */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .kpi-tile {
+      background: var(--surface-container);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-bottom: 2px solid transparent;
+    }
+    .kpi-tile.key-tile {
+      border-bottom: var(--indicator);
+    }
+    .kpi-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--on-surface-variant);
+    }
+    .kpi-value {
+      font-family: var(--font-label);
+      font-weight: 300;
+      font-size: 1.75rem;
+      line-height: 1.15;
+      color: var(--on-surface);
+      margin: var(--space-xs) 0;
+    }
+    .kpi-sub {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Tabs */
+    .tabs-bar {
+      display: flex;
+      border-bottom: 1px solid var(--outline-variant);
+      gap: var(--space-xs);
+      overflow-x: auto;
+    }
+    .tab-btn {
+      background: transparent;
+      border: 0;
+      border-bottom: 2px solid transparent;
+      padding: var(--space-sm) var(--space-md);
+      min-height: 44px;
+      cursor: pointer;
+      font-size: var(--body-size);
+      color: var(--on-surface-variant);
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      white-space: nowrap;
+      transition: color var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out);
+    }
+    .tab-btn:hover {
+      background: var(--surface-container);
+      color: var(--on-surface);
+    }
+    .tab-btn.is-active {
+      border-bottom: var(--indicator);
+      color: var(--on-surface);
+      font-weight: 600;
+    }
+    .tab-badge {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      background: var(--surface-container-high);
+      color: var(--on-surface);
+      padding: 2px 6px;
+    }
+    .tab-btn.is-active .tab-badge {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    /* Main Workspace Layout: Question Navigator + Active Question Area */
+    .practice-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    /* Left Navigator */
+    .nav-panel {
+      background: var(--surface-container);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .section-head {
+      border-bottom: var(--rule);
+      padding-bottom: var(--space-sm);
+      margin: 0;
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .progress-bar-track {
+      height: 6px;
+      background: var(--surface-container-high);
+      width: 100%;
+    }
+    .progress-bar-fill {
+      height: 100%;
+      background: var(--primary);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .q-matrix {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 6px;
+    }
+    .q-cell {
+      height: 36px;
+      border: 1px solid var(--outline-variant);
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: 0.8125rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .q-cell:hover {
+      background: var(--surface-container-high);
+    }
+    .q-cell.is-current {
+      outline: 2px solid var(--primary);
+      outline-offset: -2px;
+      font-weight: 600;
+    }
+    .q-cell.is-correct {
+      background: var(--positive-bg);
+      border-color: var(--positive);
+      color: var(--on-surface);
+    }
+    .q-cell.is-wrong {
+      background: var(--error-bg);
+      border-color: var(--error);
+      color: var(--on-surface);
+    }
+    .legend-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      font-size: 0.75rem;
+      color: var(--on-surface-variant);
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .legend-box {
+      width: 10px;
+      height: 10px;
+      border: 1px solid var(--outline);
+      display: inline-block;
+    }
+    .legend-box.correct { background: var(--positive-bg); border-color: var(--positive); }
+    .legend-box.wrong { background: var(--error-bg); border-color: var(--error); }
+    .legend-box.current { background: var(--background); border: 2px solid var(--primary); }
+
+    /* Reference Mini-Cheat Sheet in Sidebar */
+    .ref-accordion {
+      border-top: var(--rule);
+      padding-top: var(--space-sm);
+    }
+    .ref-summary {
+      cursor: pointer;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--on-surface);
+      padding: var(--space-xs) 0;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .ref-body {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      padding-top: var(--space-xs);
+    }
+    .ref-body ul {
+      margin: var(--space-xs) 0 0 0;
+      padding-left: var(--space-md);
+    }
+    .ref-body li + li { margin-top: 4px; }
+
+    /* Active Question Panel */
+    .question-stage {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      border-bottom: var(--rule);
+      padding-bottom: var(--space-sm);
+    }
+    .mode-switch {
+      display: flex;
+      gap: var(--space-xs);
+      flex-wrap: wrap;
+    }
+    .filter-chip {
+      min-height: 36px;
+      padding: 4px 12px;
+      background: var(--surface-container);
+      border: 1px solid var(--outline-variant);
+      color: var(--on-surface-variant);
+      font-size: 0.8125rem;
+      cursor: pointer;
+    }
+    .filter-chip.is-active {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--primary);
+      font-weight: 600;
+    }
+
+    .question-card {
+      background: var(--surface-container);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      border-bottom: var(--rule);
+      padding-bottom: var(--space-sm);
+    }
+    .q-id {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+      font-weight: 600;
+    }
+    .q-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+    .q-prompt {
+      font-size: 1.0625rem;
+      font-weight: 500;
+      color: var(--on-surface);
+      line-height: 1.6;
+      margin: 0;
+    }
+    .q-diagram {
+      background: var(--background);
+      border: var(--rule);
+      padding: var(--space-md);
+      overflow-x: auto;
+    }
+    .chem-eq {
+      font-family: var(--font-label);
+      font-size: 0.9375rem;
+      background: var(--background);
+      border-left: 3px solid var(--primary);
+      padding: var(--space-sm) var(--space-md);
+      margin: 0;
+      overflow-x: auto;
+    }
+
+    /* MCQ Options */
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .option-btn {
+      display: grid;
+      grid-template-columns: 32px minmax(0, 1fr) auto;
+      gap: var(--space-sm);
+      align-items: center;
+      text-align: left;
+      width: 100%;
+      min-height: 48px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      color: var(--on-surface);
+      cursor: pointer;
+      font-size: var(--body-size);
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .option-btn:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+    .option-btn.is-selected {
+      background: var(--primary-container);
+      border-color: var(--primary);
+      color: var(--on-primary-container);
+      font-weight: 500;
+    }
+    .option-btn.is-correct-opt {
+      background: var(--positive-bg);
+      border-color: var(--positive);
+      color: var(--on-surface);
+    }
+    .option-btn.is-wrong-opt {
+      background: var(--error-bg);
+      border-color: var(--error);
+      color: var(--on-surface);
+    }
+    .option-key {
+      font-family: var(--font-label);
+      font-weight: 600;
+      width: 28px;
+      height: 28px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-size: 0.8125rem;
+    }
+    .option-btn.is-selected .option-key {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+
+    /* Cloze / Short Answer Input */
+    .cloze-box {
+      background: var(--background);
+      padding: var(--space-md);
+      border: 1px solid var(--outline-variant);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .cloze-hint {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    /* Action Footer inside Question Card */
+    .q-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: var(--rule);
+    }
+    .q-nav-pair {
+      display: flex;
+      gap: var(--space-sm);
+    }
+
+    /* Lock Mechanism & Explanation Box */
+    .lock-banner {
+      background: var(--background);
+      border-left: 3px solid var(--outline);
+      padding: var(--space-md);
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      color: var(--on-surface-variant);
+      font-size: 0.9375rem;
+    }
+    .explanation-panel {
+      background: var(--background);
+      border-left: 3px solid var(--primary);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .explanation-panel.is-right { border-left-color: var(--positive); }
+    .explanation-panel.is-wrong { border-left-color: var(--error); }
+    .exp-status {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .exp-status.right { color: var(--positive); }
+    .exp-status.wrong { color: var(--error); }
+    .exp-answer-line {
+      font-weight: 600;
+      color: var(--on-surface);
+      margin: 2px 0;
+    }
+    .exp-detail {
+      color: var(--on-surface);
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    /* List View (All questions in active tab) */
+    .list-view-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    /* Report Modal / Printable Dossier Panel */
+    .report-section {
+      background: var(--surface-container);
+      padding: var(--space-lg);
+      border-top: 2px solid var(--primary);
+      display: none;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .report-section.is-open {
+      display: flex;
+    }
+    .report-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: var(--space-sm);
+    }
+    .report-card {
+      background: var(--background);
+      padding: var(--space-md);
+      border: var(--rule);
+    }
+    .report-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--background);
+      font-size: 0.875rem;
+    }
+    .report-table th {
+      background: var(--surface-container-high);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      text-align: left;
+      padding: var(--space-sm) var(--space-md);
+      color: var(--on-surface);
+    }
+    .report-table td {
+      padding: var(--space-sm) var(--space-md);
+      border-top: var(--rule);
+    }
+    .report-table tr:nth-child(even) td {
+      background: var(--surface-container);
+    }
+    .num-cell {
+      font-family: var(--font-label);
+      text-align: right;
+    }
+    .verify-box {
+      background: var(--background);
+      border: 1px solid var(--primary);
+      padding: var(--space-md);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+    }
+    .verify-code {
+      font-family: var(--font-label);
+      font-size: 1.125rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+    }
+
+    .inline-notice {
+      padding: var(--space-sm) var(--space-md);
+      background: var(--warning-bg);
+      border-left: 3px solid var(--warning);
+      color: var(--on-surface);
+      font-size: 0.875rem;
+      display: none;
+    }
+    .inline-notice.is-visible { display: block; }
+
+    /* Print Styles */
+    @media print {
+      body { background: var(--background); color: var(--on-surface); }
+      .no-print, .tabs-bar, .nav-panel, .toolbar-row, .q-actions, .header-actions {
+        display: none !important;
+      }
+      .page-grid { padding: 0; max-width: 100%; }
+      .practice-layout { display: none !important; }
+      .report-section { display: flex !important; border: 1px solid var(--on-surface); background: var(--background); }
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .top-workspace { grid-template-columns: 1fr; }
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .practice-layout { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .page-grid { padding: var(--space-sm); gap: var(--space-md); }
+      .app-header { grid-template-columns: 1fr; }
+      .kpi-grid { grid-template-columns: 1fr; }
+      .q-matrix { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <!-- Masthead -->
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">
+          <span>CAMBRIDGE INTERNATIONAL AS LEVEL CHEMISTRY · SYLLABUS 9701</span>
+          <span class="tag-pill">Chương 14–15: Hydrocarbons</span>
+          <span class="tag-pill">120 câu hỏi chuẩn hóa</span>
+        </p>
+        <h1 class="headline">Tính chất hóa học <strong>Alkane &amp; Alkene</strong></h1>
+        <p class="subtitle">
+          Hệ thống luyện tập tương tác gồm trắc nghiệm MCQ và bài tập điền từ ngắn. Đáp án và giải thích chi tiết bị khóa 100% cho đến khi bạn nộp câu trả lời.
+        </p>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="btn btn-secondary" onclick="toggleReportPanel()" id="btn-open-report">
+          <span>Xuất báo cáo / In PDF</span>
+          <i data-lucide="file-check-2" aria-hidden="true" width="18" height="18"></i>
+        </button>
+        <button type="button" class="btn btn-danger-ghost" onclick="handleResetProgress(this)" id="btn-reset-all">
+          <span>Đặt lại tiến độ</span>
+          <i data-lucide="rotate-ccw" aria-hidden="true" width="18" height="18"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Student Identity & Live Scoreboard -->
+    <section class="top-workspace" aria-label="Thông tin học sinh và bảng điểm">
+      <div class="layer">
+        <div class="field-group">
+          <label class="field-label" for="student-name-input">Họ và tên học sinh (hiển thị trên báo cáo)</label>
+          <input type="text" id="student-name-input" class="carbon-input" placeholder="Ví dụ: Nguyễn Minh Anh — Lớp 11AS1" oninput="handleStudentNameChange(this.value)">
+        </div>
+        <div class="save-status" id="save-status-line">
+          <span class="save-dot" aria-hidden="true"></span>
+          <span id="save-status-text">Đã đồng bộ tiến độ tự động</span>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-tile key-tile">
+          <span class="kpi-label">Tổng tiến độ</span>
+          <span class="kpi-value" id="kpi-total-done">0 / 120</span>
+          <span class="kpi-sub" id="kpi-total-acc">Độ chính xác: 0%</span>
+        </div>
+        <div class="kpi-tile">
+          <span class="kpi-label">Phần 1 · Alkane</span>
+          <span class="kpi-value" id="kpi-p1-score">0 / 50</span>
+          <span class="kpi-sub" id="kpi-p1-done">Đã làm: 0/50</span>
+        </div>
+        <div class="kpi-tile">
+          <span class="kpi-label">Phần 2 · Alkene</span>
+          <span class="kpi-value" id="kpi-p2-score">0 / 50</span>
+          <span class="kpi-sub" id="kpi-p2-done">Đã làm: 0/50</span>
+        </div>
+        <div class="kpi-tile">
+          <span class="kpi-label">Phần 3 · Nhận biết</span>
+          <span class="kpi-value" id="kpi-p3-score">0 / 20</span>
+          <span class="kpi-sub" id="kpi-p3-done">Đã làm: 0/20</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inline Report / Verification Panel (Printable) -->
+    <section class="report-section" id="report-panel" aria-label="Báo cáo kết quả học tập và mã xác thực">
+      <div class="q-meta">
+        <div>
+          <span class="q-id">BÁO CÁO KẾT QUẢ LUYỆN TẬP · CAMBRIDGE AS CHEMISTRY 9701</span>
+          <h2 style="margin: 4px 0 0 0; font-size: var(--headline-size); font-weight: 600;" id="report-student-title">Học sinh: Chưa nhập tên</h2>
+        </div>
+        <div class="header-actions no-print">
+          <button type="button" class="btn btn-primary" onclick="printReport()">
+            <span>In / Lưu PDF ngay</span>
+            <i data-lucide="printer" aria-hidden="true" width="18" height="18"></i>
+          </button>
+          <button type="button" class="btn btn-secondary" onclick="exportReportCsv()">
+            <span>Tải bảng điểm CSV</span>
+            <i data-lucide="download" aria-hidden="true" width="18" height="18"></i>
+          </button>
+          <button type="button" class="btn btn-ghost" onclick="toggleReportPanel()">
+            <span>Đóng báo cáo</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="verify-box">
+        <div>
+          <div class="field-label">Mã xác thực bài làm (Verification ID)</div>
+          <div class="verify-code" id="report-verify-code">CAM9701-0000-0000</div>
+          <div style="font-size: 0.8125rem; color: var(--on-surface-variant);" id="report-timestamp">Thời gian tạo: --</div>
+        </div>
+        <div style="text-align: right;">
+          <div class="field-label">Tổng điểm đạt được</div>
+          <div style="font-family: var(--font-label); font-size: 1.5rem; font-weight: 600;" id="report-total-grade">0 / 120 (0.0%)</div>
+        </div>
+      </div>
+
+      <table class="report-table">
+        <thead>
+          <tr>
+            <th>Chuyên đề luyện tập</th>
+            <th class="num-cell">Số câu</th>
+            <th class="num-cell">Đã mở khóa</th>
+            <th class="num-cell">Số câu đúng</th>
+            <th class="num-cell">Tỉ lệ chính xác</th>
+          </tr>
+        </thead>
+        <tbody id="report-breakdown-body"></tbody>
+      </table>
+
+      <div class="layer-nested">
+        <div class="field-label">Nhận xét &amp; Khuyến nghị ôn tập theo chuẩn 9701</div>
+        <p id="report-recommendation" style="margin: 6px 0 0 0; font-size: 0.9375rem;"></p>
+      </div>
+    </section>
+
+    <!-- 3 Practice Tabs -->
+    <nav class="tabs-bar" role="tablist" aria-label="Chọn phần luyện tập">
+      <button type="button" role="tab" class="tab-btn is-active" id="tab-btn-1" aria-selected="true" onclick="switchTab(1)">
+        <span>1. Tính chất hóa học Alkane</span>
+        <span class="tab-badge" id="tab-badge-1">0/50</span>
+      </button>
+      <button type="button" role="tab" class="tab-btn" id="tab-btn-2" aria-selected="false" onclick="switchTab(2)">
+        <span>2. Tính chất hóa học Alkene</span>
+        <span class="tab-badge" id="tab-badge-2">0/50</span>
+      </button>
+      <button type="button" role="tab" class="tab-btn" id="tab-btn-3" aria-selected="false" onclick="switchTab(3)">
+        <span>3. Phối hợp &amp; Nhận biết Alkane – Alkene</span>
+        <span class="tab-badge" id="tab-badge-3">0/20</span>
+      </button>
+    </nav>
+
+    <!-- Main Practice Workspace -->
+    <main class="practice-layout">
+      <!-- Left Sidebar: Question Matrix + Quick Reference -->
+      <aside class="nav-panel" aria-label="Bảng điều hướng câu hỏi">
+        <div>
+          <h2 class="section-head">
+            <span id="nav-section-title">Phần 1 · 50 câu</span>
+            <span class="q-id" id="nav-progress-pct">0%</span>
+          </h2>
+          <div class="progress-bar-track" style="margin-top: var(--space-sm);">
+            <div class="progress-bar-fill" id="nav-progress-bar" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <div class="legend-row">
+          <span class="legend-item"><span class="legend-box current"></span> Đang xem</span>
+          <span class="legend-item"><span class="legend-box correct"></span> Đúng</span>
+          <span class="legend-item"><span class="legend-box wrong"></span> Sai</span>
+        </div>
+
+        <div class="q-matrix" id="question-matrix" aria-label="Ma trận chọn câu hỏi"></div>
+
+        <details class="ref-accordion">
+          <summary class="ref-summary">
+            <span>Tóm tắt điều kiện 9701 (Không chứa đáp án)</span>
+            <i data-lucide="chevron-down" aria-hidden="true" width="16" height="16"></i>
+          </summary>
+          <div class="ref-body">
+            <ul>
+              <li><strong>Alkane</strong>: CₙH₂ₙ₊₂, lai hóa sp³ (109.5°), liên kết σ bền &amp; không phân cực.</li>
+              <li><strong>Thế gốc tự do</strong>: tia UV (homolytic fission) → Initiation, Propagation, Termination.</li>
+              <li><strong>Alkene</strong>: CₙH₂ₙ, chứa C=C (1σ + 1π), sp² (~120°, thực tế HCH 117° ở ethene).</li>
+              <li><strong>Cộng</strong>: H₂ (Ni/Pt, nhiệt), H₂O hơi (H₃PO₄), X₂ &amp; HX (nhiệt độ phòng).</li>
+              <li><strong>KMnO₄</strong>: loãng lạnh → diol; đặc nóng → cắt mạch đôi (CO₂, acid, ketone).</li>
+            </ul>
+          </div>
+        </details>
+      </aside>
+
+      <!-- Right Stage: Toolbar + Question Card(s) -->
+      <section class="question-stage" aria-label="Khu vực làm bài">
+        <div class="toolbar-row">
+          <div class="mode-switch" role="group" aria-label="Lọc dạng câu hỏi">
+            <button type="button" class="filter-chip is-active" id="filter-all" onclick="setFilter('all')">Tất cả</button>
+            <button type="button" class="filter-chip" id="filter-unanswered" onclick="setFilter('unanswered')">Chưa làm</button>
+            <button type="button" class="filter-chip" id="filter-wrong" onclick="setFilter('wrong')">Làm sai</button>
+            <button type="button" class="filter-chip" id="filter-mcq" onclick="setFilter('mcq')">Trắc nghiệm</button>
+            <button type="button" class="filter-chip" id="filter-cloze" onclick="setFilter('cloze')">Điền từ</button>
+          </div>
+          <div class="mode-switch" role="group" aria-label="Chế độ hiển thị">
+            <button type="button" class="filter-chip is-active" id="view-single" onclick="setViewMode('single')">Từng câu</button>
+            <button type="button" class="filter-chip" id="view-list" onclick="setViewMode('list')">Danh sách</button>
+          </div>
+        </div>
+
+        <div class="inline-notice" id="stage-notice" role="status"></div>
+
+        <!-- Single Question Container -->
+        <div id="single-question-host"></div>
+
+        <!-- List Question Container -->
+        <div id="list-question-host" class="list-view-wrap" style="display: none;"></div>
+      </section>
+    </main>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    // =========================================================================
+    // DỮ LIỆU 120 CÂU HỎI CHUẨN CAMBRIDGE AS LEVEL CHEMISTRY (9701)
+    // =========================================================================
+    // Mỗi câu có: id, part (1|2|3), num, type ('mcq'|'cloze'), topic, prompt,
+    // eq (optional), svg (optional), options (for mcq), answer (index or array of accepted strings),
+    // hint (for cloze), explain
+    const QUESTIONS = [
+      // ==================== PHẦN 1: ALKANE (50 CÂU) ====================
+      {
+        id: `P1-Q1`, part: 1, num: 1, type: `mcq`, topic: `Khái niệm & Công thức`,
+        prompt: `Công thức chung của dãy đồng đẳng alkane mạch hở (chỉ chứa liên kết đơn C–C và C–H) là gì?`,
+        options: [`CₙH₂ₙ`, `CₙH₂ₙ₊₂`, `CₙH₂ₙ₋₂`, `CₙHₙ`],
+        answer: 1,
+        explain: `Alkane mạch hở là hydrocarbon no (saturated hydrocarbons), mỗi nguyên tử carbon tạo 4 liên kết đơn σ nên công thức chung là CₙH₂ₙ₊₂.`
+      },
+      {
+        id: `P1-Q2`, part: 1, num: 2, type: `mcq`, topic: `Tính trơ hóa học`,
+        prompt: `Vì sao các alkane nói chung rất trơ (unreactive) đối với các tác nhân phân cực như axit, kiềm (NaOH) hay chất oxi hóa mạnh ở điều kiện thường?`,
+        options: [
+          `Do chứa liên kết π dễ bị phân cực âm`,
+          `Do hiệu độ âm điện giữa C và H rất nhỏ (liên kết không phân cực) và năng lượng liên kết C–C, C–H lớn`,
+          `Do phân tử alkane luôn tồn tại ở trạng thái khí nên không va chạm`,
+          `Do alkane có cặp electron tự do đẩy các tác nhân nucleophile`
+        ],
+        answer: 1,
+        explain: `Theo syllabus 9701 (14.1.5), liên kết C–H và C–C bền vững (năng lượng liên kết cao) và độ âm điện của C và H gần nhau nên phân tử không phân cực; không có vùng mang δ+ để hút nucleophile và không có vùng giàu mật độ e để hút electrophile.`
+      },
+      {
+        id: `P1-Q3`, part: 1, num: 3, type: `cloze`, topic: `Phân loại Hydrocarbon`,
+        prompt: `Hoàn thành thuật ngữ tiếng Anh chuẩn Cambridge: Alkane chứa tối đa số nguyên tử H trên mỗi nguyên tử C và không có liên kết bội nên được gọi là _____ hydrocarbons.`,
+        hint: `Nhập 1 từ tiếng Anh (gợi ý: bắt đầu bằng chữ s...)`,
+        answer: [`saturated`],
+        explain: `Alkane được gọi là saturated hydrocarbons (hydrocarbon no) vì tất cả các nguyên tử carbon đều tạo 4 liên kết đơn (lai hóa sp³).`
+      },
+      {
+        id: `P1-Q4`, part: 1, num: 4, type: `mcq`, topic: `Điều chế Alkane`,
+        prompt: `Trong công nghiệp và phòng thí nghiệm, alkane có thể được điều chế trực tiếp từ alkene bằng phản ứng cộng hydrogen (hydrogenation). Điều kiện chuẩn của phản ứng này là gì?`,
+        options: [
+          `H₂(g), xúc tác Ni hoặc Pt và đun nóng (khoảng 140 °C)`,
+          `H₂O(g), xúc tác H₃PO₄ đặc và 300 °C`,
+          `H₂(g), chiếu tia tử ngoại (UV) ở nhiệt độ phòng`,
+          `NaOH trong ethanol, đun hồi lưu`
+        ],
+        answer: 0,
+        explain: `Syllabus 9701 (14.1.1a): Cộng H₂ vào alkene cần khí H₂(g), chất xúc tác kim loại Pt hoặc Ni (dạng bột mịn) và đun nóng (khoảng 140 °C với Ni).`
+      },
+      {
+        id: `P1-Q5`, part: 1, num: 5, type: `mcq`, topic: `Điều chế Alkane`,
+        prompt: `Ngoài phản ứng hydro hóa alkene, phương pháp nào sau đây cũng tạo ra các alkane có phân tử khối (Mᵣ) nhỏ hơn và hữu ích hơn từ dầu mỏ?`,
+        options: [
+          `Chưng cất phân đoạn ở áp suất thường`,
+          `Crackinh (cracking) alkane mạch dài bằng nhiệt với xúc tác Al₂O₃`,
+          `Trùng hợp cộng ethene`,
+          `Oxi hóa không hoàn toàn methane`
+        ],
+        answer: 1,
+        explain: `Syllabus 9701 (14.1.1b & 14.1.4): Cracking sử dụng nhiệt độ cao và xúc tác Al₂O₃ (hoặc SiO₂) để bẻ gãy các alkane mạch dài nặng thành alkane mạch ngắn hơn (làm nhiên liệu xăng) và alkene.`
+      },
+      {
+        id: `P1-Q6`, part: 1, num: 6, type: `cloze`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Điền từ còn thiếu: Khi phân tử Cl₂ hấp thụ tia tử ngoại (UV), liên kết Cl–Cl bị phân cắt đồng đều, mỗi nguyên tử giữ 1 electron. Kiểu phân cắt liên kết này gọi là _____ fission.`,
+        hint: `Nhập 1 từ tiếng Anh (homolytic hoặc heterolytic)`,
+        answer: [`homolytic`],
+        explain: `Homolytic fission (phân cắt đồng li) xảy ra khi cặp electron dùng chung chia đều cho hai nguyên tử, tạo thành hai gốc tự do (free radicals) mỗi gốc mang 1 electron độc thân.`
+      },
+      {
+        id: `P1-Q7`, part: 1, num: 7, type: `mcq`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Cho phản ứng thế của ethane với bromine dưới ánh sáng UV. Phương trình tổng quát cho sản phẩm thế một lần là gì?`,
+        options: [
+          `C₂H₆ + Br₂ → C₂H₄Br₂ + H₂`,
+          `C₂H₆ + Br₂ → C₂H₅Br + HBr`,
+          `C₂H₆ + 2Br₂ → C₂H₄Br₂ + 2HBr`,
+          `C₂H₆ + Br₂ → C₂H₆Br₂`
+        ],
+        answer: 1,
+        explain: `Phản ứng thế gốc tự do thay thế 1 nguyên tử H bằng 1 nguyên tử Br và giải phóng phân tử HBr: C₂H₆ + Br₂ → C₂H₅Br + HBr.`
+      },
+      {
+        id: `P1-Q8`, part: 1, num: 8, type: `mcq`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Nếu trộn hexane với nước bromine và đặt trong tủ tối hoàn toàn ở nhiệt độ phòng, hiện tượng quan sát được là gì?`,
+        options: [
+          `Màu cam của bromine biến mất ngay lập tức`,
+          `Có khí HBr thoát ra mạnh`,
+          `Không có phản ứng xảy ra, màu bromine vẫn giữ nguyên`,
+          `Tạo kết tủa trắng bromohexane`
+        ],
+        answer: 2,
+        explain: `Không có ánh sáng UV để cung cấp năng lượng phá vỡ liên kết Br–Br thành gốc tự do Br• (giai đoạn Initiation), do đó phản ứng thế không xảy ra trong bóng tối.`
+      },
+      {
+        id: `P1-Q9`, part: 1, num: 9, type: `mcq`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Phương trình nào biểu diễn đúng giai đoạn Khơi mào (Initiation) của phản ứng giữa ethane và chlorine dưới tia UV?`,
+        options: [
+          `C₂H₆ → C₂H₅• + H•`,
+          `Cl₂ → 2Cl•`,
+          `C₂H₆ + Cl• → C₂H₅• + HCl`,
+          `Cl₂ → Cl⁺ + Cl⁻`
+        ],
+        answer: 1,
+        explain: `Liên kết Cl–Cl yếu hơn liên kết C–H và C–C nên bị tia UV phá vỡ đồng li đầu tiên trong bước Initiation: Cl₂ → 2Cl•.`
+      },
+      {
+        id: `P1-Q10`, part: 1, num: 10, type: `cloze`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Hoàn thành tên giai đoạn thứ 2 trong cơ chế thế gốc tự do (nơi gốc tự do tấn công phân tử và liên tục tái tạo gốc tự do mới theo phản ứng dây chuyền): _____.`,
+        hint: `Nhập 1 từ tiếng Anh (Initiation / Propagation / Termination)`,
+        answer: [`propagation`],
+        explain: `Giai đoạn phát triển mạch (Propagation) gồm chuỗi bước lặp lại: một phân tử + một gốc tự do tạo ra phân tử mới + gốc tự do mới.`
+      },
+      {
+        id: `P1-Q11`, part: 1, num: 11, type: `mcq`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Trong phản ứng giữa methane (CH₄) và chlorine (Cl₂), cặp phương trình nào sau đây biểu diễn đúng hai bước Phát triển mạch (Propagation)?`,
+        options: [
+          `CH₄ + Cl• → CH₃Cl + H•  và  H• + Cl₂ → HCl + Cl•`,
+          `CH₄ + Cl• → •CH₃ + HCl  và  •CH₃ + Cl₂ → CH₃Cl + Cl•`,
+          `•CH₃ + Cl• → CH₃Cl  và  Cl• + Cl• → Cl₂`,
+          `CH₄ → •CH₃ + H•  và  Cl₂ → 2Cl•`
+        ],
+        answer: 1,
+        explain: `Không bao giờ tạo gốc H• tự do trong phản ứng thế alkane với Cl₂/Br₂. Bước 1: CH₄ + Cl• → •CH₃ + HCl; Bước 2: •CH₃ + Cl₂ → CH₃Cl + Cl• (tái tạo Cl•).`
+      },
+      {
+        id: `P1-Q12`, part: 1, num: 12, type: `mcq`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Trong cơ chế thế gốc tự do của ethane với Cl₂, sản phẩm phụ butane (C₄H₁₀) được tìm thấy với lượng nhỏ. Phản ứng nào giải thích sự hình thành butane?`,
+        options: [
+          `2C₂H₆ → C₄H₁₀ + H₂ (giai đoạn Initiation)`,
+          `•C₂H₅ + •C₂H₅ → C₄H₁₀ (giai đoạn Termination)`,
+          `C₂H₅Cl + •C₂H₅ → C₄H₁₀ + Cl• (giai đoạn Propagation)`,
+          `C₂H₆ + Cl₂ → C₄H₁₀ + 2HCl`
+        ],
+        answer: 1,
+        explain: `Ở giai đoạn Tắt mạch (Termination), hai gốc tự do ethyl (•C₂H₅) gặp nhau và kết hợp tạo phân tử butane (C₄H₁₀), không tạo thêm gốc tự do mới.`
+      },
+      {
+        id: `P1-Q13`, part: 1, num: 13, type: `cloze`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Viết sản phẩm hữu cơ chính của bước tắt mạch khi hai gốc tự do methyl (•CH₃) kết hợp với nhau (dùng công thức phân tử dạng C2H6): _____.`,
+        hint: `Nhập công thức phân tử của alkane tạo thành (ví dụ: C2H6)`,
+        answer: [`c2h6`, `ch3ch3`],
+        explain: `•CH₃ + •CH₃ → C₂H₆ (ethane). Đây là bằng chứng thực nghiệm chứng minh sự tồn tại của gốc tự do •CH₃ trong phản ứng thế methane.`
+      },
+      {
+        id: `P1-Q14`, part: 1, num: 14, type: `mcq`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Tại sao phản ứng thế gốc tự do của alkane thường cho hỗn hợp nhiều sản phẩm khó tách (ví dụ: CH₃Cl, CH₂Cl₂, CHCl₃, CCl₄)?`,
+        options: [
+          `Vì sản phẩm thế lần 1 vẫn tiếp tục bị gốc Cl• tấn công ở giai đoạn propagation khi có dư Cl₂`,
+          `Vì tia UV phân hủy trực tiếp sản phẩm CH₃Cl`,
+          `Vì nước làm thủy phân CH₃Cl ngay lập tức`,
+          `Vì phản ứng xảy ra quá chậm nên không kiểm soát được`
+        ],
+        answer: 0,
+        explain: `Gốc tự do Cl• rất hoạt động và không chọn lọc; nó có thể tách nguyên tử H từ CH₃Cl, CH₂Cl₂, CHCl₃ trong các bước propagation tiếp theo, dẫn tới hỗn hợp sản phẩm thế nhiều lần.`
+      },
+      {
+        id: `P1-Q15`, part: 1, num: 15, type: `mcq`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Đặc điểm chung của mọi gốc tự do (free radical) là gì?`,
+        options: [
+          `Luôn mang điện tích âm (-1)`,
+          `Luôn mang điện tích dương (+1)`,
+          `Có ít nhất một electron độc thân chưa ghép đôi nên rất kém bền và hoạt động mạnh`,
+          `Chỉ tồn tại ở nhiệt độ dưới 0 °C`
+        ],
+        answer: 2,
+        explain: `Gốc tự do là nguyên tử hoặc nhóm nguyên tử trung hòa điện có 1 electron độc thân chưa ghép đôi (biểu diễn bằng dấu chấm •), do đó có xu hướng phản ứng rất mạnh để ghép đôi electron.`
+      },
+      {
+        id: `P1-Q16`, part: 1, num: 16, type: `mcq`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Nếu muốn thu được tỉ lệ sản phẩm CH₃Cl cao nhất khi cho methane tác dụng với chlorine dưới ánh sáng UV, cần điều chỉnh điều kiện nào?`,
+        options: [
+          `Dùng lượng dư khí Cl₂`,
+          `Dùng lượng dư khí CH₄`,
+          `Thêm xúc tác H₂SO₄ đặc`,
+          `Thực hiện trong bóng tối ở 25 °C`
+        ],
+        answer: 1,
+        explain: `Khi dùng dư CH₄, xác suất gốc Cl• va chạm với phân tử CH₄ cao hơn nhiều so với CH₃Cl, giúp hạn chế sự thế tiếp thành CH₂Cl₂, CHCl₃ và CCl₄.`
+      },
+      {
+        id: `P1-Q17`, part: 1, num: 17, type: `cloze`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Viết công thức của sản phẩm vô cơ (khí tạo khói trắng trong không khí ẩm) sinh ra trong phản ứng giữa ethane và bromine dưới tia UV: _____.`,
+        hint: `Nhập công thức hóa học 3 ký tự`,
+        answer: [`hbr`],
+        explain: `Trong bước propagation: C₂H₆ + Br• → •C₂H₅ + HBr. Sản phẩm phụ vô cơ là khí hydrogen bromide (HBr).`
+      },
+      {
+        id: `P1-Q18`, part: 1, num: 18, type: `mcq`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Khi brom hóa propane (CH₃CH₂CH₃) dưới tia UV, thu được đồng phân thế 1 lần nào?`,
+        options: [
+          `Chỉ có 1-bromopropane`,
+          `Chỉ có 2-bromopropane`,
+          `Hỗn hợp cả 1-bromopropane và 2-bromopropane`,
+          `1,2-dibromopropane`
+        ],
+        answer: 2,
+        explain: `Propane có hai loại nguyên tử H khác nhau (ở C1/C3 và ở C2), nên sự thế gốc tự do xảy ra ở cả hai vị trí tạo hỗn hợp 1-bromopropane và 2-bromopropane.`
+      },
+      {
+        id: `P1-Q19`, part: 1, num: 19, type: `mcq`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Trong cơ chế thế gốc tự do của ethane với Cl₂, bước nào sau đây thuộc giai đoạn Tắt mạch (Termination)?`,
+        options: [
+          `C₂H₆ + Cl• → •C₂H₅ + HCl`,
+          `•C₂H₅ + Cl₂ → C₂H₅Cl + Cl•`,
+          `•C₂H₅ + Cl• → C₂H₅Cl`,
+          `Cl₂ → 2Cl•`
+        ],
+        answer: 2,
+        explain: `Termination là bước kết hợp hai gốc tự do để tạo 1 phân tử bền (không còn gốc tự do): •C₂H₅ + Cl• → C₂H₅Cl.`
+      },
+      {
+        id: `P1-Q20`, part: 1, num: 20, type: `mcq`, topic: `Phản ứng cháy`,
+        prompt: `Phương trình cân bằng nào biểu diễn đúng phản ứng đốt cháy hoàn toàn (complete combustion) ethane trong lượng dư oxygen?`,
+        options: [
+          `C₂H₆ + 3O₂ → 2CO₂ + 3H₂O`,
+          `2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O`,
+          `2C₂H₆ + 5O₂ → 4CO + 6H₂O`,
+          `C₂H₆ + 4O₂ → 2CO₂ + 3H₂O`
+        ],
+        answer: 1,
+        explain: `Đốt cháy hoàn toàn 1 mol C₂H₆ cần (2 + 6/4) = 3.5 mol O₂, tương ứng 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O.`
+      },
+      {
+        id: `P1-Q21`, part: 1, num: 21, type: `cloze`, topic: `Phản ứng cháy`,
+        prompt: `Cân bằng hệ số của O₂ trong phương trình đốt cháy hoàn toàn octane (thành phần chính của xăng): C₈H₁₈ + ___ O₂ → 8CO₂ + 9H₂O (nhập số thập phân hoặc phân số dạng 12.5).`,
+        hint: `Tính tổng nguyên tử O ở vế phải rồi chia cho 2`,
+        answer: [`12.5`, `25/2`],
+        explain: `Tổng O ở vế phải = 8×2 + 9×1 = 25 nguyên tử O, tương đương 12.5 phân tử O₂ (hoặc 2C₈H₁₈ + 25O₂ → 16CO₂ + 18H₂O).`
+      },
+      {
+        id: `P1-Q22`, part: 1, num: 22, type: `mcq`, topic: `Phản ứng cháy không hoàn toàn`,
+        prompt: `Khi đốt cháy alkane trong điều kiện thiếu oxygen (ví dụ trong động cơ đốt trong), sản phẩm độc hại nào được tạo thành do cháy không hoàn toàn?`,
+        options: [
+          `Khí carbon monoxide (CO) và muội than (C)`,
+          `Khí hydrogen (H₂) và ozone (O₃)`,
+          `Khí sulfur dioxide (SO₂)`,
+          `Axit nitric (HNO₃)`
+        ],
+        answer: 0,
+        explain: `Cháy không hoàn toàn (incomplete combustion) khi thiếu O₂ tạo ra khí CO (không màu, không mùi, rất độc) và/hoặc hạt carbon rắn (muội than).`
+      },
+      {
+        id: `P1-Q23`, part: 1, num: 23, type: `mcq`, topic: `Độc tính khí CO`,
+        prompt: `Vì sao khí carbon monoxide (CO) lại cực kỳ nguy hiểm đối với sức khỏe con người?`,
+        options: [
+          `CO ăn mòn trực tiếp mô phổi do tạo axit mạnh với nước`,
+          `CO liên kết bền chặt với haemoglobin trong máu, ngăn cản haemoglobin vận chuyển O₂ đến tế bào`,
+          `CO làm đông tụ tức thì huyết tương`,
+          `CO gây hiệu ứng nhà kính mạnh nhất trong khí quyển`
+        ],
+        answer: 1,
+        explain: `Theo sách giáo khoa Cambridge AS Chemistry (trang 205), CO là khí không mùi, liên kết với haemoglobin mạnh hơn O₂ nhiều lần khiến máu mất khả năng vận chuyển oxygen, dẫn đến chóng mặt, bất tỉnh và tử vong.`
+      },
+      {
+        id: `P1-Q24`, part: 1, num: 24, type: `cloze`, topic: `Phản ứng cháy không hoàn toàn`,
+        prompt: `Hoàn thành phương trình đốt cháy không hoàn toàn methane tạo khí CO và nước: 2CH₄ + ___ O₂ → 2CO + 4H₂O (nhập một số nguyên).`,
+        hint: `Đếm số nguyên tử O ở vế phải và chia cho 2`,
+        answer: [`3`],
+        explain: `Vế phải có 2(O trong CO) + 4(O trong H₂O) = 6 nguyên tử O, tương ứng với 3O₂.`
+      },
+      {
+        id: `P1-Q25`, part: 1, num: 25, type: `mcq`, topic: `Ô nhiễm động cơ đốt trong`,
+        prompt: `Ngoài CO và hydrocarbon chưa cháy hết (unburnt hydrocarbons), khí thải động cơ xăng còn chứa nitrogen oxides (NO, NO₂). Nguồn gốc hình thành NO là gì?`,
+        options: [
+          `Do xăng chứa hàm lượng lớn hợp chất của nitrogen`,
+          `Do N₂ và O₂ trong không khí phản ứng với nhau ở nhiệt độ và áp suất rất cao trong xi-lanh động cơ`,
+          `Do sự phân hủy nước làm mát động cơ`,
+          `Do chất xúc tác bạch kim tạo ra`
+        ],
+        answer: 1,
+        explain: `Trong buồng đốt động cơ có tia lửa điện và nhiệt độ cực cao, khí N₂ và O₂ từ không khí kết hợp thu nhiệt: N₂(g) + O₂(g) → 2NO(g).`
+      },
+      {
+        id: `P1-Q26`, part: 1, num: 26, type: `mcq`, topic: `Tác hại môi trường`,
+        prompt: `Oxides of nitrogen (NOₓ) và unburnt hydrocarbons thải ra từ xe cộ góp phần gây ra hiện tượng môi trường nào dưới đây?`,
+        options: [
+          `Mưa axit (acid rain) và sương mù quang hóa (photochemical smog)`,
+          `Tăng lượng oxygen trong tầng đối lưu`,
+          `Trung hòa nước biển bị axit hóa`,
+          `Làm giảm nhiệt độ toàn cầu nhanh chóng`
+        ],
+        answer: 0,
+        explain: `NO₂ phản ứng với O₂ và H₂O tạo HNO₃ gây mưa axit (và xúc tác oxi hóa SO₂ → SO₃); NOₓ cùng hydrocarbon chưa cháy tạo sương mù quang hóa và ozone tầng mặt đất gây hại hô hấp.`
+      },
+      {
+        id: `P1-Q27`, part: 1, num: 27, type: `mcq`, topic: `Catalytic Converter`,
+        prompt: `Trong bộ chuyển đổi xúc tác (catalytic converter) gắn ở ống xả ô tô, kim loại quý nào thường được phủ dạng tổ ong làm chất xúc tác dị thể?`,
+        options: [
+          `Sắt (Fe) và đồng (Cu)`,
+          `Platinum (Pt), Palladium (Pd) và Rhodium (Rh)`,
+          `Nhôm (Al) và kẽm (Zn)`,
+          `Chì (Pb) và thủy ngân (Hg)`
+        ],
+        answer: 1,
+        explain: `Bộ chuyển đổi xúc tác dùng lớp mỏng Pt, Pd, Rh phủ trên khung gốm tổ ong để tăng tối đa diện tích bề mặt tiếp xúc (heterogeneous catalysis).`
+      },
+      {
+        id: `P1-Q28`, part: 1, num: 28, type: `mcq`, topic: `Catalytic Converter`,
+        prompt: `Phương trình nào mô tả đúng phản ứng loại bỏ đồng thời CO và NO trong catalytic converter?`,
+        options: [
+          `2CO + 2NO → 2CO₂ + N₂`,
+          `CO + NO → C + NO₂`,
+          `2CO + NO → 2CO₂ + 0.5N₂O`,
+          `CO + 2NO → CO₂ + N₂O`
+        ],
+        answer: 0,
+        explain: `Syllabus 9701: 2CO(g) + 2NO(g) → 2CO₂(g) + N₂(g). CO bị oxi hóa thành CO₂ còn NO bị khử thành N₂ vô hại.`
+      },
+      {
+        id: `P1-Q29`, part: 1, num: 29, type: `cloze`, topic: `Catalytic Converter`,
+        prompt: `Hoàn thành phương trình oxi hóa hydrocarbon chưa cháy hết (ví dụ octane) trong bộ chuyển đổi xúc tác: 2C₈H₁₈ + 25O₂ → 16CO₂ + ___ H₂O.`,
+        hint: `Nhập hệ số nguyên đứng trước H₂O`,
+        answer: [`18`],
+        explain: `2 phân tử C₈H₁₈ có 36 nguyên tử H, tạo ra 18 phân tử H₂O.`
+      },
+      {
+        id: `P1-Q30`, part: 1, num: 30, type: `mcq`, topic: `Catalytic Converter`,
+        prompt: `Tại sao xe lắp catalytic converter tuyệt đối không được dùng xăng pha chì (leaded petrol)?`,
+        options: [
+          `Vì chì làm tăng trị số octane quá mức`,
+          `Vì chì bám chặt lên bề mặt kim loại quý Pt/Pd/Rh làm "ngộ độc" chất xúc tác (catalyst poisoning)`,
+          `Vì chì phản ứng tạo khí CO₂ nhiều hơn`,
+          `Vì chì làm đông đặc nhiên liệu`
+        ],
+        answer: 1,
+        explain: `Chì bị hấp phụ bất thuận nghịch lên các tâm hoạt động của xúc tác Pt/Rh, làm mất hoàn toàn hiệu quả chuyển hóa CO và NO.`
+      },
+      {
+        id: `P1-Q31`, part: 1, num: 31, type: `mcq`, topic: `Crackinh`,
+        prompt: `Phản ứng crackinh (cracking) một phân tử decane (C₁₀H₂₂) tạo ra 1 phân tử octane (C₈H₁₈) và một sản phẩm X. Công thức của X là gì?`,
+        options: [`CH₄`, `C₂H₆`, `C₂H₄`, `C₃H₆`],
+        answer: 2,
+        explain: `Áp dụng bảo toàn nguyên tử: C₁₀H₂₂ → C₈H₁₈ + C₂H₄ (ethene).`
+      },
+      {
+        id: `P1-Q32`, part: 1, num: 32, type: `cloze`, topic: `Crackinh`,
+        prompt: `Crackinh dodecane (C₁₂H₂₆) thu được 1 phân tử hexane (C₆H₁₄), 1 phân tử ethene (C₂H₄) và 1 phân tử alkene Y. Công thức phân tử của Y là _____ (ví dụ C4H8).`,
+        hint: `Bảo toàn số nguyên tử C và H: 12 - 6 - 2 = ?`,
+        answer: [`c4h8`],
+        explain: `Số C của Y = 12 − 6 − 2 = 4; Số H của Y = 26 − 14 − 4 = 8 → Y là C₄H₈ (butene).`
+      },
+      {
+        id: `P1-Q33`, part: 1, num: 33, type: `mcq`, topic: `Crackinh`,
+        prompt: `Vai trò kinh tế chính của quá trình crackinh trong lọc dầu là gì?`,
+        options: [
+          `Chuyển các phân đoạn nặng, nhu cầu thấp thành xăng (alkane mạch ngắn hơn) và alkene dùng làm nguyên liệu hóa dầu`,
+          `Chuyển alkene nhẹ thành nhựa đường`,
+          `Loại bỏ hoàn toàn carbon khỏi dầu thô`,
+          `Tạo khí N₂ tinh khiết`
+        ],
+        answer: 0,
+        explain: `Dầu thô chứa quá nhiều phân đoạn nặng (dầu đốt, sáp) và ít phân đoạn nhẹ (xăng, naphtha). Cracking bẻ gãy các phân tử lớn thành alkane mạch ngắn làm nhiên liệu và alkene (ethene, propene) để sản xuất polymer, ethanol.`
+      },
+      {
+        id: `P1-Q34`, part: 1, num: 34, type: `mcq`, topic: `Crackinh`,
+        prompt: `Chất xúc tác nào được sử dụng trong phản ứng crackinh xúc tác (catalytic cracking) theo chương trình Cambridge 9701?`,
+        options: [
+          `Bột Ni ở 140 °C`,
+          `Al₂O₃ (aluminium oxide) hoặc zeolite nung nóng`,
+          `Dung dịch H₂SO₄ loãng`,
+          `KMnO₄ trong môi trường kiềm`
+        ],
+        answer: 1,
+        explain: `Syllabus 9701 (14.1.1b): Cracking alkane mạch dài thực hiện bằng cách đun nóng với xúc tác Al₂O₃ (hoặc hỗn hợp Al₂O₃/SiO₂ ở khoảng 450–500 °C).`
+      },
+      {
+        id: `P1-Q35`, part: 1, num: 35, type: `mcq`, topic: `Tính chất vật lý & Mạch C`,
+        prompt: `Khi số nguyên tử carbon tăng dần trong dãy đồng đẳng alkane mạch không nhánh, nhiệt độ sôi thay đổi như thế nào và vì sao?`,
+        options: [
+          `Giảm dần vì liên kết C–C yếu đi`,
+          `Tăng dần vì số electron tăng làm lực liên kết van der Waals (tương tác phân tán tức thời) giữa các phân tử mạnh hơn`,
+          `Không đổi vì đều là phân tử không phân cực`,
+          `Tăng dần vì xuất hiện liên kết hydrogen`
+        ],
+        answer: 1,
+        explain: `Alkane chỉ có lực liên kết giữa các phân tử là van der Waals (id-id). Phân tử càng dài, càng nhiều electron và diện tích tiếp xúc càng lớn nên lực van der Waals càng mạnh → cần nhiều năng lượng hơn để tách các phân tử khi sôi.`
+      },
+      {
+        id: `P1-Q36`, part: 1, num: 36, type: `mcq`, topic: `Đồng phân & Nhiệt độ sôi`,
+        prompt: `So sánh nhiệt độ sôi của pentane (mạch thẳng) và 2,2-dimethylpropane (mạch nhánh, cùng công thức C₅H₁₂). Nhận định nào đúng?`,
+        options: [
+          `2,2-dimethylpropane sôi cao hơn vì khối lượng riêng lớn hơn`,
+          `Pentane sôi cao hơn vì mạch thẳng có diện tích tiếp xúc giữa các phân tử lớn hơn, lực van der Waals mạnh hơn`,
+          `Cả hai có nhiệt độ sôi bằng hệt nhau vì cùng Mᵣ`,
+          `2,2-dimethylpropane không bay hơi được`
+        ],
+        answer: 1,
+        explain: `Đồng phân mạch nhánh có dạng gần cầu hơn nên diện tích bề mặt tiếp xúc nhỏ hơn mạch thẳng, làm lực van der Waals yếu hơn và nhiệt độ sôi thấp hơn.`
+      },
+      {
+        id: `P1-Q37`, part: 1, num: 37, type: `cloze`, topic: `Danh pháp Alkane`,
+        prompt: `Cho công thức cấu tạo thu gọn: CH₃CH(CH₃)CH₂CH(CH₃)₂. Tên IUPAC chuẩn của alkane này là _____ (viết liền đúng định dạng như 2,4-dimethylpentane).`,
+        hint: `Chọn mạch chính 5 carbon và đánh số từ đầu gần nhánh hơn`,
+        answer: [`2,4-dimethylpentane`],
+        explain: `Mạch dài nhất có 5 C (pentane). Có 2 nhóm methyl gắn tại vị trí C2 và C4 → 2,4-dimethylpentane.`
+      },
+      {
+        id: `P1-Q38`, part: 1, num: 38, type: `mcq`, topic: `Cấu trúc & Lai hóa`,
+        prompt: `Trạng thái lai hóa của mỗi nguyên tử carbon và góc liên kết H–C–H trong phân tử ethane (C₂H₆) là gì?`,
+        options: [
+          `sp², góc 120°`,
+          `sp³, góc 109.5°`,
+          `sp, góc 180°`,
+          `sp³, góc 90°`
+        ],
+        answer: 1,
+        explain: `Mỗi carbon trong alkane tạo 4 liên kết σ (lai hóa sp³). 4 cặp electron liên kết đẩy nhau đều nhau tạo hình tứ diện với góc liên kết xấp xỉ 109.5°.`
+      },
+      {
+        id: `P1-Q39`, part: 1, num: 39, type: `mcq`, topic: `Tính chất vật lý`,
+        prompt: `Tại sao hexane và nước không trộn lẫn vào nhau và tạo thành hai lớp chất lỏng tách biệt?`,
+        options: [
+          `Vì hexane nặng hơn nước nhiều`,
+          `Vì hexane không phân cực, không thể tạo liên kết hydrogen với nước để bù đắp năng lượng phá vỡ liên kết hydrogen giữa các phân tử nước`,
+          `Vì hexane phản ứng tạo khí đẩy nước ra`,
+          `Vì nước có liên kết ion`
+        ],
+        answer: 1,
+        explain: `Các phân tử nước liên kết mạnh với nhau qua liên kết hydrogen; phân tử hexane không phân cực chỉ tương tác yếu (van der Waals) nên không thể hòa tan vào nước.`
+      },
+      {
+        id: `P1-Q40`, part: 1, num: 40, type: `mcq`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Số lượng sản phẩm monoclo hóa (chỉ tính đồng phân cấu tạo) thu được khi cho 2-methylbutane phản ứng với Cl₂ (tỉ lệ 1:1, tia UV) là bao nhiêu?`,
+        options: [`2`, `3`, `4`, `5`],
+        answer: 2,
+        explain: `2-methylbutane (CH₃–CH(CH₃)–CH₂–CH₃) có 4 nhóm H không tương đương về mặt hóa học: ở C1 (nhóm CH₃ gắn C2), ở C2 (nhóm CH), ở C3 (nhóm CH₂), và ở C4 (nhóm CH₃ cuối mạch) → 4 đồng phân cấu tạo monoclo.`
+      },
+      {
+        id: `P1-Q41`, part: 1, num: 41, type: `cloze`, topic: `Tính toán hóa học Alkane`,
+        prompt: `1.50 g ethane (Mᵣ = 30.0) phản ứng với lượng dư Cl₂ thu được 1.29 g chloroethane (Mᵣ = 64.5). Tính hiệu suất phần trăm (%) của phản ứng tạo chloroethane (làm tròn 1 chữ số thập phân, chỉ nhập số).`,
+        hint: `n(C₂H₆) = 1.50/30 = 0.05 mol; n(C₂H₅Cl) = 1.29/64.5 = 0.02 mol`,
+        answer: [`40`, `40.0`],
+        explain: `Số mol ethane = 1.50 / 30.0 = 0.050 mol. Số mol chloroethane thu được = 1.29 / 64.5 = 0.020 mol. Hiệu suất = (0.020 / 0.050) × 100% = 40.0%.`
+      },
+      {
+        id: `P1-Q42`, part: 1, num: 42, type: `mcq`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Khi thay Cl₂ bằng Br₂ trong phản ứng thế gốc tự do với ethane dưới tia UV, nhận xét nào đúng về tốc độ phản ứng?`,
+        options: [
+          `Br₂ phản ứng mãnh liệt hơn Cl₂ nhiều lần`,
+          `Cl₂ phản ứng nhanh hơn Br₂ vì Cl₂ hoạt động hóa học mạnh hơn và tạo gốc Cl• phản ứng mạnh hơn`,
+          `Cả hai có tốc độ giống hệt nhau`,
+          `Br₂ không phản ứng ngay cả khi có tia UV`
+        ],
+        answer: 1,
+        explain: `Khả năng oxi hóa và mức độ hoạt động của halogen giảm dần từ F₂ → Cl₂ → Br₂ → I₂. Vì vậy phản ứng thế gốc tự do của Cl₂ diễn ra nhanh và ít chọn lọc hơn Br₂.`
+      },
+      {
+        id: `P1-Q43`, part: 1, num: 43, type: `mcq`, topic: `Năng lượng liên kết & Cơ chế`,
+        prompt: `Trong bước Khơi mào (Initiation) của hỗn hợp CH₄ và Cl₂, tại sao liên kết Cl–Cl bị phá vỡ trước chứ không phải liên kết C–H?`,
+        options: [
+          `Vì liên kết Cl–Cl (242 kJ mol⁻¹) yếu hơn đáng kể so với liên kết C–H (410 kJ mol⁻¹)`,
+          `Vì Cl₂ ở thể khí còn CH₄ ở thể lỏng`,
+          `Vì C–H là liên kết ion`,
+          `Vì phân tử CH₄ phản xạ tia UV`
+        ],
+        answer: 0,
+        explain: `Năng lượng liên kết Cl–Cl là ~242 kJ mol⁻¹ (và Br–Br là ~193 kJ mol⁻¹), thấp hơn nhiều so với liên kết C–H (~410 kJ mol⁻¹), nên photon tia UV đủ năng lượng cắt đứt liên kết halogen trước.`
+      },
+      {
+        id: `P1-Q44`, part: 1, num: 44, type: `cloze`, topic: `Phản ứng cháy & Khí`,
+        prompt: `Đốt cháy hoàn toàn 10 cm³ khí propane (C₃H₈) trong lượng dư khí O₂ ở nhiệt độ phòng và áp suất thường. Sau khi làm nguội về nhiệt độ phòng (nước ngưng tụ thành lỏng), thể tích khí CO₂ sinh ra là bao nhiêu cm³?`,
+        hint: `C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l); tỉ lệ thể tích khí = tỉ lệ mol`,
+        answer: [`30`],
+        explain: `Theo định luật Avogadro, tỉ lệ thể tích các khí bằng tỉ lệ mol: 1 mol C₃H₈ tạo 3 mol CO₂ → 10 cm³ C₃H₈ tạo 30 cm³ CO₂.`
+      },
+      {
+        id: `P1-Q45`, part: 1, num: 45, type: `mcq`, topic: `Phản ứng thế nhiều lần`,
+        prompt: `Khi cho ethane (C₂H₆) phản ứng với lượng dư khí chlorine (Cl₂) dưới ánh sáng mặt trời mạnh, sản phẩm thế hoàn toàn cuối cùng (ngoài HCl) là chất nào?`,
+        options: [`CH₂ClCH₂Cl`, `C₂Cl₆ (hexachloroethane)`, `C₂H₂Cl₄`, `CCl₄`],
+        answer: 1,
+        explain: `Với Cl₂ dư, toàn bộ 6 nguyên tử H trong ethane lần lượt bị thay thế bởi Cl, tạo ra hexachloroethane (C₂Cl₆) và 6 phân tử HCl.`
+      },
+      {
+        id: `P1-Q46`, part: 1, num: 46, type: `mcq`, topic: `Cycloalkane`,
+        prompt: `Cyclopentane (C₅H₁₀) khác pentane (C₅H₁₂) ở điểm cơ bản nào?`,
+        options: [
+          `Cyclopentane là hydrocarbon không no có liên kết C=C`,
+          `Cyclopentane có công thức chung CₙH₂ₙ giống alkene nhưng chỉ chứa liên kết đơn (vẫn là hydrocarbon no)`,
+          `Cyclopentane làm mất màu nước bromine ngay trong bóng tối`,
+          `Cyclopentane tan tốt trong nước`
+        ],
+        answer: 1,
+        explain: `Cycloalkane tạo vòng khép kín nên mất 2 nguyên tử H so với alkane mạch hở (công thức chung CₙH₂ₙ), nhưng mọi liên kết C–C vẫn là liên kết đơn bão hòa nên không có phản ứng cộng như alkene.`
+      },
+      {
+        id: `P1-Q47`, part: 1, num: 47, type: `cloze`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Trong một bước phát triển mạch (Propagation), tổng số gốc tự do ở vế trái (chất tham gia) là 1, vậy tổng số gốc tự do ở vế phải (sản phẩm) luôn bằng _____.`,
+        hint: `Nhập một chữ số`,
+        answer: [`1`],
+        explain: `Quy luật nhận diện nhanh 3 giai đoạn: Initiation (0 gốc → 2 gốc); Propagation (1 gốc → 1 gốc); Termination (2 gốc → 0 gốc).`
+      },
+      {
+        id: `P1-Q48`, part: 1, num: 48, type: `mcq`, topic: `Giám sát khí thải`,
+        prompt: `Kỹ thuật phân tích hiện đại nào được đề cập trong chương trình AS Chemistry 9701 để theo dõi nồng độ khí thải CO và các khí ô nhiễm trong không khí?`,
+        options: [
+          `Quang phổ hồng ngoại (Infra-red spectroscopy)`,
+          `Chuẩn độ axit–bazơ bằng phenolphthalein`,
+          `Điện phân dung dịch muối ăn`,
+          `Kết tinh phân đoạn`
+        ],
+        answer: 0,
+        explain: `Sách Cambridge AS Chemistry (trang 213 & Chương 18) nêu rõ: Quang phổ hồng ngoại (IR spectroscopy) được dùng để giám sát khí thải như CO, NOₓ và hydrocarbon chưa cháy trong không khí vì mỗi liên kết hấp thụ ở số sóng đặc trưng.`
+      },
+      {
+        id: `P1-Q49`, part: 1, num: 49, type: `mcq`, topic: `Cơ chế thế gốc tự do`,
+        prompt: `Trong phản ứng giữa CH₄ và Cl₂ dưới tia UV, phương trình nào KHÔNG xảy ra trong cơ chế thực tế (vì năng lượng hoạt hóa quá cao)?`,
+        options: [
+          `Cl₂ → 2Cl•`,
+          `CH₄ + Cl• → CH₃Cl + H•`,
+          `•CH₃ + Cl₂ → CH₃Cl + Cl•`,
+          `•CH₃ + Cl• → CH₃Cl`
+        ],
+        answer: 1,
+        explain: `Bước CH₄ + Cl• → CH₃Cl + H• tạo gốc H• rất không bền (thu nhiệt lớn) và bị cản trở về mặt không gian, nên thực tế Cl• luôn tách H tạo HCl: CH₄ + Cl• → •CH₃ + HCl.`
+      },
+      {
+        id: `P1-Q50`, part: 1, num: 50, type: `cloze`, topic: `Crackinh`,
+        prompt: `Viết công thức của alkane đơn giản nhất có thể dùng làm sản phẩm trong quá trình crackinh butane (C₄H₁₀ → alkane + propene): _____.`,
+        hint: `Propene là C₃H₆; lấy C₄H₁₀ trừ C₃H₆`,
+        answer: [`ch4`],
+        explain: `C₄H₁₀ → CH₄ (methane) + C₃H₆ (propene).`
+      },
+
+      // ==================== PHẦN 2: ALKENE (50 CÂU) ====================
+      {
+        id: `P2-Q1`, part: 2, num: 1, type: `mcq`, topic: `Cấu tạo liên kết C=C`,
+        prompt: `Liên kết đôi C=C trong phân tử ethene (C₂H₄) được cấu tạo bởi những loại liên kết nào?`,
+        options: [
+          `Hai liên kết sigma (σ) giống hệt nhau`,
+          `Một liên kết sigma (σ) do xen phủ trục và một liên kết pi (π) do xen phủ bên của hai orbital p`,
+          `Hai liên kết pi (π) vuông góc với nhau`,
+          `Một liên kết cộng hóa trị và một liên kết ion`
+        ],
+        answer: 1,
+        explain: `Mỗi carbon trong C=C lai hóa sp² tạo 3 liên kết σ trong cùng mặt phẳng; mỗi carbon còn 1 electron trong orbital 2p không lai hóa xen phủ bên tạo 1 liên kết π có hai đám mây electron nằm trên và dưới mặt phẳng phân tử.`
+      },
+      {
+        id: `P2-Q2`, part: 2, num: 2, type: `mcq`, topic: `Tính hoạt động của Alkene`,
+        prompt: `Tại sao alkene phản ứng hóa học dễ dàng và mạnh hơn nhiều so với alkane?`,
+        options: [
+          `Vì alkene có khối lượng phân tử lớn hơn`,
+          `Vì liên kết C=C có vùng mật độ electron cao (4 electron, đặc biệt là liên kết π yếu hơn liên kết σ), dễ dàng thu hút tác nhân electrophile`,
+          `Vì alkene dễ bị phân cắt đồng li tạo gốc tự do ở 0 °C`,
+          `Vì liên kết C–H trong alkene là liên kết ion`
+        ],
+        answer: 1,
+        explain: `Mặc dù ethene là phân tử không phân cực tổng thể, vùng liên kết đôi C=C có mật độ electron cao từ 4 electron (trong đó liên kết π yếu hơn và đám mây e lộ ra ngoài mặt phẳng), khiến nó dễ bị electrophile tấn công.`
+      },
+      {
+        id: `P2-Q3`, part: 2, num: 3, type: `cloze`, topic: `Định nghĩa Electrophile`,
+        prompt: `Điền từ tiếng Anh chuẩn Cambridge: Tác nhân ái điện tử (electrophile) là một tiểu phân có khả năng nhận một cặp electron từ vùng giàu electron để tạo liên kết cộng hóa trị mới — tức là một electron-pair _____.`,
+        hint: `Nhập 1 từ tiếng Anh (donor hoặc acceptor)`,
+        answer: [`acceptor`],
+        explain: `Theo định nghĩa chuẩn 9701: "An electrophile is an acceptor of a pair of electrons." (Ngược lại, nucleophile là donor).`
+      },
+      {
+        id: `P2-Q4`, part: 2, num: 4, type: `mcq`, topic: `Phản ứng cộng H₂`,
+        prompt: `Cho propene tác dụng với khí H₂ dư qua xúc tác bột Ni ở 140 °C. Sản phẩm hữu cơ thu được là gì?`,
+        options: [`Propan-1-ol`, `Propane`, `Propanone`, `Poly(propene)`],
+        answer: 1,
+        explain: `CH₃CH=CH₂ + H₂ → CH₃CH₂CH₃ (propane). Trong công nghiệp thực phẩm, phản ứng này được dùng để hydro hóa một phần dầu thực vật lỏng thành bơ thực vật (margarine).`
+      },
+      {
+        id: `P2-Q5`, part: 2, num: 5, type: `mcq`, topic: `Phản ứng cộng hơi nước (Hydration)`,
+        prompt: `Điều kiện công nghiệp chuẩn Cambridge 9701 để tổng hợp ethanol trực tiếp từ ethene và hơi nước (steam) là gì?`,
+        options: [
+          `Nước lạnh ở 25 °C, không cần xúc tác`,
+          `Hơi nước H₂O(g), xúc tác axit phosphoric đặc (H₃PO₄), nhiệt độ ~300 °C và áp suất ~60 atm`,
+          `Dung dịch NaOH đặc, đun sôi`,
+          `Ánh sáng UV và xúc tác Al₂O₃`
+        ],
+        answer: 1,
+        explain: `Syllabus 9701 (14.2.2a-ii): Ethene + hơi nước H₂O(g) qua xúc tác H₃PO₄ đặc (tẩm trên chất mang rắn, ~300 °C, 60 atm) tạo ethanol: CH₂=CH₂ + H₂O → CH₃CH₂OH.`
+      },
+      {
+        id: `P2-Q6`, part: 2, num: 6, type: `mcq`, topic: `Phản ứng cộng Halogen`,
+        prompt: `Khi sục khí ethene vào dung dịch nước bromine ở nhiệt độ phòng, sản phẩm hữu cơ chính thu được là gì?`,
+        options: [
+          `Bromoethene`,
+          `1,1-dibromoethane`,
+          `1,2-dibromoethane`,
+          `2-bromoethanol`
+        ],
+        answer: 2,
+        explain: `Liên kết π bị phá vỡ và mỗi nguyên tử carbon của liên kết đôi gắn thêm 1 nguyên tử Br tạo 1,2-dibromoethane (CH₂BrCH₂Br), đồng thời làm mất màu da cam của nước bromine.`
+      },
+      {
+        id: `P2-Q7`, part: 2, num: 7, type: `cloze`, topic: `Cơ chế Electrophilic Addition`,
+        prompt: `Khi phân tử Br₂ không phân cực tiến lại gần đám mây π giàu electron của ethene, cặp electron trong liên kết Br–Br bị đẩy lệch về phía nguyên tử Br ở xa hơn, tạo thành một lưỡng cực cảm ứng (induced _____).`,
+        hint: `Nhập 1 từ tiếng Anh (dipole)`,
+        answer: [`dipole`],
+        explain: `Vùng mật độ electron cao ở liên kết C=C đẩy cặp electron trong liên kết Br–Br ra xa, khiến nguyên tử Br gần C=C hơn mang điện tích dương một phần (Brδ⁺) và nguyên tử Br ở xa mang Brδ⁻ (lưỡng cực cảm ứng — induced dipole).`
+      },
+      {
+        id: `P2-Q8`, part: 2, num: 8, type: `mcq`, topic: `Cơ chế Electrophilic Addition`,
+        prompt: `Trong bước đầu tiên của cơ chế cộng electrophile giữa ethene và Br₂, mũi tên cong (curly arrow) thứ nhất đi từ đâu đến đâu?`,
+        options: [
+          `Từ nguyên tử Brδ⁺ đến liên kết C=C`,
+          `Từ liên kết đôi C=C đến nguyên tử Brδ⁺ (và mũi tên thứ hai từ liên kết Br–Br đến nguyên tử Brδ⁻)`,
+          `Từ nguyên tử H của ethene đến Brδ⁻`,
+          `Từ cặp electron tự do của Brδ⁻ đến nguyên tử C`
+        ],
+        answer: 1,
+        explain: `Mũi tên cong luôn xuất phát từ vùng giàu electron (cặp e hoặc liên kết π) hướng tới tâm nghèo electron (electrophile). Do đó mũi tên 1 đi từ C=C tới Brδ⁺; mũi tên 2 đi từ liên kết Br–Br tới Brδ⁻ (phân cắt dị li).`
+      },
+      {
+        id: `P2-Q9`, part: 2, num: 9, type: `mcq`, topic: `Cơ chế Electrophilic Addition`,
+        prompt: `Loại phân cắt liên kết nào xảy ra ở phân tử Br–Br hoặc H–Br trong bước đầu của cơ chế cộng electrophile?`,
+        options: [
+          `Phân cắt đồng li (homolytic fission)`,
+          `Phân cắt dị li (heterolytic fission)`,
+          `Phân cắt nhiệt (thermal cracking)`,
+          `Ion hóa bởi tia UV`
+        ],
+        answer: 1,
+        explain: `Cả hai electron trong liên kết Br–Br hoặc H–Br đều chuyển về nguyên tử Br có độ âm điện lớn hơn (hoặc ở xa hơn) tạo ion Br⁻. Đây là phân cắt dị li (heterolytic fission).`
+      },
+      {
+        id: `P2-Q10`, part: 2, num: 10, type: `cloze`, topic: `Tiểu phân trung gian`,
+        prompt: `Trong bước 1 của cơ chế cộng Br₂ hoặc HBr vào ethene, sau khi một nguyên tử Br (hoặc H) gắn vào một nguyên tử C, nguyên tử C còn lại chỉ có 3 liên kết và mang điện tích dương (+1). Tiểu phân trung gian này gọi là _____.`,
+        hint: `Nhập 1 từ tiếng Anh (carbocation)`,
+        answer: [`carbocation`],
+        explain: `Ion trung gian chứa nguyên tử carbon mang điện tích dương (+1) và chỉ có 3 liên kết cộng hóa trị gọi là carbocation. Ở bước 2, ion Br⁻ dùng cặp e tự do tấn công vào C⁺.`
+      },
+      {
+        id: `P2-Q11`, part: 2, num: 11, type: `mcq`, topic: `Cơ chế cộng với HBr`,
+        prompt: `Trong phản ứng cộng HBr vào propene (CH₃CH=CH₂), tiểu phân nào đóng vai trò là tác nhân electrophile ở bước 1?`,
+        options: [
+          `Nguyên tử Hδ⁺ trong phân tử phân cực Hδ⁺–Brδ⁻`,
+          `Ion Br⁻`,
+          `Nguyên tử Brδ⁻`,
+          `Nhóm CH₃`
+        ],
+        answer: 0,
+        explain: `Br có độ âm điện lớn hơn H nên liên kết H–Br phân cực: Hδ⁺–Brδ⁻. Đầu Hδ⁺ thiếu electron sẽ nhận cặp e từ liên kết π của propene.`
+      },
+      {
+        id: `P2-Q12`, part: 2, num: 12, type: `mcq`, topic: `Hiệu ứng cảm ứng +I`,
+        prompt: `Nhóm alkyl (như –CH₃, –C₂H₅) ảnh hưởng như thế nào đến nguyên tử carbon mang điện tích dương trong carbocation?`,
+        options: [
+          `Nhóm alkyl hút electron mạnh, làm tăng mật độ điện tích dương trên C⁺`,
+          `Nhóm alkyl có hiệu ứng đẩy electron dương (+I), giúp san sẻ và làm giảm mật độ điện tích dương trên C⁺, giúp carbocation bền hơn`,
+          `Nhóm alkyl không có bất kỳ ảnh hưởng điện tử nào`,
+          `Nhóm alkyl biến carbocation thành gốc tự do`
+        ],
+        answer: 1,
+        explain: `Syllabus 9701 (14.2.5): Nhóm alkyl đẩy electron về phía C⁺ (positive inductive effect, +I), làm điện tích dương được giải tỏa (giảm mật độ điện tích tập trung) nên tiểu phân trung gian bền vững về mặt năng lượng hơn.`
+      },
+      {
+        id: `P2-Q13`, part: 2, num: 13, type: `mcq`, topic: `Độ bền Carbocation`,
+        prompt: `Thứ tự độ bền của các carbocation từ bền nhất đến kém bền nhất là gì?`,
+        options: [
+          `Bậc 1 (1°) > Bậc 2 (2°) > Bậc 3 (3°)`,
+          `Bậc 3 (3°) > Bậc 2 (2°) > Bậc 1 (1°)`,
+          `Bậc 2 (2°) > Bậc 3 (3°) > Bậc 1 (1°)`,
+          `Tất cả đều có độ bền bằng nhau`
+        ],
+        answer: 1,
+        explain: `Carbocation bậc 3 (R₃C⁺) có 3 nhóm alkyl đẩy electron (+I) làm bền hóa tốt nhất; bậc 2 (R₂CH⁺) có 2 nhóm alkyl; bậc 1 (RCH₂⁺) chỉ có 1 nhóm alkyl → Độ bền: 3° > 2° > 1°.`
+      },
+      {
+        id: `P2-Q14`, part: 2, num: 14, type: `cloze`, topic: `Quy tắc Markovnikov`,
+        prompt: `Khi cộng HBr vào propene (CH₃CH=CH₂), sản phẩm chính thu được là _____ (viết tên IUPAC: 1-bromopropane hay 2-bromopropane).`,
+        hint: `Sản phẩm chính đi qua carbocation bậc 2 bền hơn`,
+        answer: [`2-bromopropane`],
+        explain: `H⁺ gắn vào C1 (ít thế hơn, nhiều H hơn) tạo carbocation bậc 2 CH₃–C⁺H–CH₃ (bền hơn carbocation bậc 1 CH₃–CH₂–C⁺H₂). Sau đó Br⁻ tấn công tạo sản phẩm chính là 2-bromopropane.`
+      },
+      {
+        id: `P2-Q15`, part: 2, num: 15, type: `mcq`, topic: `Quy tắc Markovnikov`,
+        prompt: `Khi cho 2-methylpropene ((CH₃)₂C=CH₂) tác dụng với HCl(g) ở nhiệt độ phòng, sản phẩm chính và loại carbocation trung gian tạo ra nó lần lượt là gì?`,
+        options: [
+          `1-chloro-2-methylpropane qua carbocation bậc 1`,
+          `2-chloro-2-methylpropane qua carbocation bậc 3`,
+          `2-chloro-2-methylpropane qua carbocation bậc 2`,
+          `1-chloro-2-methylpropane qua carbocation bậc 3`
+        ],
+        answer: 1,
+        explain: `H⁺ cộng vào =CH₂ tạo carbocation bậc 3 (CH₃)₂C⁺–CH₃ (cực bền nhờ 3 nhóm –CH₃ gây hiệu ứng +I), sau đó Cl⁻ tấn công tạo sản phẩm chính 2-chloro-2-methylpropane.`
+      },
+      {
+        id: `P2-Q16`, part: 2, num: 16, type: `mcq`, topic: `Quy tắc Markovnikov`,
+        prompt: `Trong phản ứng cộng HBr vào but-1-ene (CH₃CH₂CH=CH₂), sản phẩm phụ (minor product) hình thành với tỉ lệ nhỏ là chất nào?`,
+        options: [
+          `2-bromobutane`,
+          `1-bromobutane`,
+          `1,2-dibromobutane`,
+          `2-methyl-1-bromopropane`
+        ],
+        answer: 1,
+        explain: `Sản phẩm chính đi qua carbocation bậc 2 là 2-bromobutane; sản phẩm phụ đi qua carbocation bậc 1 kém bền hơn (CH₃CH₂CH₂CH₂⁺) là 1-bromobutane.`
+      },
+      {
+        id: `P2-Q17`, part: 2, num: 17, type: `mcq`, topic: `Đối xứng & Sản phẩm cộng`,
+        prompt: `Alkene nào sau đây khi cộng HBr chỉ cho DUY NHẤT một sản phẩm hữu cơ (không có đồng phân chính/phụ)?`,
+        options: [
+          `Propene`,
+          `But-1-ene`,
+          `But-2-ene`,
+          `Pent-1-ene`
+        ],
+        answer: 2,
+        explain: `But-2-ene (CH₃CH=CHCH₃) là alkene đối xứng: hai nguyên tử C mang liên kết đôi có môi trường giống hệt nhau, nên dù H⁺ cộng vào C2 hay C3 đều cho duy nhất 2-bromobutane.`
+      },
+      {
+        id: `P2-Q18`, part: 2, num: 18, type: `cloze`, topic: `Cộng HBr vào Alkene bất đối`,
+        prompt: `Khi cho 2-methylbut-2-ene ((CH₃)₂C=CHCH₃) cộng HBr, viết tên IUPAC của sản phẩm chính: _____.`,
+        hint: `So sánh carbocation bậc 3 tại C2 và bậc 2 tại C3`,
+        answer: [`2-bromo-2-methylbutane`],
+        explain: `Cộng H⁺ vào C3 tạo carbocation bậc 3 tại C2 (bền hơn bậc 2 tại C3). Br⁻ gắn vào C2 tạo 2-bromo-2-methylbutane.`
+      },
+      {
+        id: `P2-Q19`, part: 2, num: 19, type: `mcq`, topic: `Cộng nước vào Alkene bất đối`,
+        prompt: `Cho propene phản ứng với hơi nước (H₂O(g), xúc tác H₃PO₄). Dựa theo độ bền carbocation, sản phẩm chính thu được là rượu nào?`,
+        options: [
+          `Propan-1-ol`,
+          `Propan-2-ol`,
+          `Propane-1,2-diol`,
+          `Propanal`
+        ],
+        answer: 1,
+        explain: `Tương tự cộng HX, hơi nước cộng qua carbocation bậc 2 (CH₃–C⁺H–CH₃) tạo sản phẩm chính là propan-2-ol (CH₃CH(OH)CH₃).`
+      },
+      {
+        id: `P2-Q20`, part: 2, num: 20, type: `mcq`, topic: `Cộng trong dung dịch nước Br₂`,
+        prompt: `Tại sao người ta thường sục khí alkene qua dung dịch Br₂ trong dung môi trơ (như CCl₄) nếu muốn thu 1,2-dibromoalkane tinh khiết thay vì nước bromine Br₂(aq)?`,
+        options: [
+          `Vì trong nước Br₂(aq), phân tử H₂O cũng là nucleophile có nồng độ cao và có thể tấn công carbocation tạo sản phẩm phụ bromo-alcohol (ví dụ CH₂BrCH₂OH)`,
+          `Vì Br₂ không tan chút nào trong nước`,
+          `Vì nước làm kết tủa ethene`,
+          `Vì CCl₄ làm xúc tác cho phản ứng cộng hydrogen`
+        ],
+        answer: 0,
+        explain: `Khi dùng nước Br₂(aq), lượng lớn phân tử H₂O (có cặp e tự do trên O) cạnh tranh với Br⁻ để tấn công vào carbocation trung gian, tạo thêm 2-bromoethanol.`
+      },
+      {
+        id: `P2-Q21`, part: 2, num: 21, type: `mcq`, topic: `Oxi hóa KMnO₄ loãng lạnh`,
+        prompt: `Khi lắc alkene với dung dịch KMnO₄ loãng, lạnh đã được axit hóa (cold dilute acidified KMnO₄), hiện tượng và sản phẩm hữu cơ tạo thành là gì?`,
+        options: [
+          `Dung dịch tím nhạt mất màu; alkene chuyển thành hợp chất diol (chứa 2 nhóm –OH trên 2 nguyên tử C nối đôi cũ)`,
+          `Có khí CO₂ sủi bọt mạnh; liên kết đôi bị cắt đứt hoàn toàn`,
+          `Không có hiện tượng gì xảy ra`,
+          `Tạo kết tủa đỏ gạch`
+        ],
+        answer: 0,
+        explain: `Syllabus 9701 (14.2.2b): KMnO₄ loãng, lạnh, axit hóa chỉ phá vỡ liên kết π yếu và gắn hai nhóm –OH vào hai carbon của liên kết đôi tạo thành diol (như ethane-1,2-diol), làm mất màu tím nhạt.`
+      },
+      {
+        id: `P2-Q22`, part: 2, num: 22, type: `cloze`, topic: `Oxi hóa KMnO₄ loãng lạnh`,
+        prompt: `Viết tên IUPAC của sản phẩm diol tạo thành khi cho propene tác dụng với KMnO₄ loãng, lạnh, axit hóa: _____.`,
+        hint: `Gồm 3 carbon và 2 nhóm -OH ở vị trí 1 và 2`,
+        answer: [`propane-1,2-diol`],
+        explain: `CH₃CH=CH₂ + [O] + H₂O → CH₃CH(OH)CH₂OH, tên gọi là propane-1,2-diol.`
+      },
+      {
+        id: `P2-Q23`, part: 2, num: 23, type: `mcq`, topic: `Oxi hóa KMnO₄ đặc nóng`,
+        prompt: `Khi đun nóng alkene với dung dịch KMnO₄ đậm đặc, axit hóa (hot concentrated acidified KMnO₄), điều gì xảy ra với liên kết đôi C=C?`,
+        options: [
+          `Chỉ liên kết π bị phá vỡ tạo diol`,
+          `Cả liên kết σ và liên kết π của C=C bị cắt đứt hoàn toàn (rupture), oxi hóa tạo CO₂, axit carboxylic hoặc ketone tùy nhóm thế`,
+          `Alkene bị khử thành alkane`,
+          `Alkene trùng hợp thành poly(alkene)`
+        ],
+        answer: 1,
+        explain: `Syllabus 9701 (14.2.2c): KMnO₄ đặc nóng cắt đứt hoàn toàn liên kết đôi C=C. Phản ứng này dùng để xác định vị trí liên kết đôi trong phân tử alkene lớn.`
+      },
+      {
+        id: `P2-Q24`, part: 2, num: 24, type: `mcq`, topic: `Quy tắc cắt mạch KMnO₄ đặc nóng`,
+        prompt: `Trong phản ứng oxi hóa bằng KMnO₄ đặc nóng, nếu một nguyên tử carbon của liên kết đôi C=C liên kết với HAI nguyên tử hydrogen (=CH₂), nó sẽ bị oxi hóa thành sản phẩm nào?`,
+        options: [
+          `Methanoic acid (HCOOH)`,
+          `Khí carbon dioxide (CO₂) và H₂O`,
+          `Methanal (HCHO)`,
+          `Methanol (CH₃OH)`
+        ],
+        answer: 1,
+        explain: `Theo sách giáo khoa 9701 (trang 210): H₂C= bị oxi hóa hoàn toàn thành CO₂ (và H₂O), vì methanoic acid tiếp tục bị KMnO₄ đặc nóng oxi hóa thành CO₂.`
+      },
+      {
+        id: `P2-Q25`, part: 2, num: 25, type: `mcq`, topic: `Quy tắc cắt mạch KMnO₄ đặc nóng`,
+        prompt: `Nếu một nguyên tử carbon của liên kết đôi gắn với 1 nguyên tử H và 1 nhóm alkyl (R–CH=), sản phẩm oxi hóa cuối cùng từ đầu mạch này với KMnO₄ đặc nóng là gì?`,
+        options: [
+          `Ancol RCH₂OH`,
+          `Axit carboxylic RCOOH`,
+          `Ketone RCOR'`,
+          `Khí CO₂`
+        ],
+        answer: 1,
+        explain: `Ban đầu nhóm R–CH= tạo aldehyde RCHO, nhưng KMnO₄ đặc nóng tiếp tục oxi hóa aldehyde thành axit carboxylic RCOOH.`
+      },
+      {
+        id: `P2-Q26`, part: 2, num: 26, type: `mcq`, topic: `Quy tắc cắt mạch KMnO₄ đặc nóng`,
+        prompt: `Nếu một nguyên tử carbon của liên kết đôi gắn với 2 nhóm alkyl (R₁R₂C=), sản phẩm oxi hóa với KMnO₄ đặc nóng là gì?`,
+        options: [
+          `Axit carboxylic`,
+          `Ketone (R₁R₂C=O)`,
+          `Khí CO₂`,
+          `Aldehyde`
+        ],
+        answer: 1,
+        explain: `Nhóm R₁R₂C= không còn nguyên tử H gắn trực tiếp nên bị oxi hóa thành ketone R₁R₂C=O và dừng lại (ketone bền với tác nhân oxi hóa).`
+      },
+      {
+        id: `P2-Q27`, part: 2, num: 27, type: `cloze`, topic: `Bài toán cắt mạch KMnO₄ đặc nóng`,
+        prompt: `Đun nóng 2-methylpropene ((CH₃)₂C=CH₂) với KMnO₄ đặc nóng axit hóa, thu được khí CO₂ và một ketone. Tên IUPAC của ketone đó là _____ (tên 9701).`,
+        hint: `Ketone có 3 nguyên tử carbon`,
+        answer: [`propanone`, `acetone`],
+        explain: `Đầu (CH₃)₂C= chuyển thành (CH₃)₂C=O (propanone), đầu =CH₂ chuyển thành CO₂ + H₂O.`
+      },
+      {
+        id: `P2-Q28`, part: 2, num: 28, type: `mcq`, topic: `Bài toán cắt mạch KMnO₄ đặc nóng`,
+        prompt: `Đun nóng pent-2-ene (CH₃CH=CHCH₂CH₃) với dung dịch KMnO₄ đặc nóng có axit. Hỗn hợp sản phẩm hữu cơ thu được là gì?`,
+        options: [
+          `Ethanoic acid và propanoic acid`,
+          `Ethanal và propanal`,
+          `Propanone và ethanoic acid`,
+          `Chỉ có pentanoic acid`
+        ],
+        answer: 0,
+        explain: `Cắt đôi CH₃CH=CHCH₂CH₃: nửa trái CH₃CH= tạo CH₃COOH (ethanoic acid); nửa phải =CHCH₂CH₃ tạo CH₃CH₂COOH (propanoic acid).`
+      },
+      {
+        id: `P2-Q29`, part: 2, num: 29, type: `mcq`, topic: `Bài toán cắt mạch KMnO₄ đặc nóng`,
+        prompt: `Khi oxi hóa 2-methylbut-2-ene ((CH₃)₂C=CHCH₃) bằng KMnO₄ đặc nóng, hai sản phẩm hữu cơ thu được là gì?`,
+        options: [
+          `Propanone và ethanoic acid`,
+          `Butanone và CO₂`,
+          `Ethanoic acid và propanoic acid`,
+          `Propanal và ethanal`
+        ],
+        answer: 0,
+        explain: `Đầu (CH₃)₂C= tạo propanone ((CH₃)₂C=O); đầu =CHCH₃ tạo ethanoic acid (CH₃COOH).`
+      },
+      {
+        id: `P2-Q30`, part: 2, num: 30, type: `cloze`, topic: `Xác định cấu tạo Alkene`,
+        prompt: `Một alkene X (C₄H₈) khi đun nóng với KMnO₄ đặc nóng có sủi bọt khí CO₂ thoát ra và thu được propanoic acid (CH₃CH₂COOH). Tên IUPAC của alkene X là _____.`,
+        hint: `Có khí CO₂ nghĩa là có nhóm =CH₂ ở đầu mạch`,
+        answer: [`but-1-ene`],
+        explain: `Có CO₂ → đầu =CH₂. Có CH₃CH₂COOH → phần còn lại là CH₃CH₂CH=. Ghép lại được CH₃CH₂CH=CH₂ (but-1-ene).`
+      },
+      {
+        id: `P2-Q31`, part: 2, num: 31, type: `mcq`, topic: `Xác định cấu tạo Alkene`,
+        prompt: `Oxi hóa một alkene Y mạch hở bằng KMnO₄ đặc nóng chỉ thu được DUY NHẤT một sản phẩm hữu cơ là ethanoic acid (CH₃COOH). Y là chất nào?`,
+        options: [
+          `But-1-ene`,
+          `But-2-ene`,
+          `2-methylpropene`,
+          `Ethene`
+        ],
+        answer: 1,
+        explain: `Hai nửa của liên kết đôi đều tạo ra CH₃COOH (CH₃CH=). Vậy Y là CH₃CH=CHCH₃ (but-2-ene).`
+      },
+      {
+        id: `P2-Q32`, part: 2, num: 32, type: `mcq`, topic: `Oxi hóa KMnO₄ đặc nóng`,
+        prompt: `Cân bằng phương trình oxi hóa ethene bằng KMnO₄ đặc nóng (dùng [O] biểu diễn nguyên tử oxygen từ chất oxi hóa): C₂H₄ + x[O] → 2CO₂ + 2H₂O. Giá trị của x là bao nhiêu?`,
+        options: [`2`, `4`, `6`, `8`],
+        answer: 2,
+        explain: `Tổng số nguyên tử O ở vế phải = 2×2 (trong 2CO₂) + 2×1 (trong 2H₂O) = 6 → cần 6[O].`
+      },
+      {
+        id: `P2-Q33`, part: 2, num: 33, type: `mcq`, topic: `Trùng hợp cộng`,
+        prompt: `Phản ứng trùng hợp cộng (addition polymerisation) các phân tử ethene tạo poly(ethene) xảy ra như thế nào?`,
+        options: [
+          `Tách ra phân tử nước H₂O ở mỗi mắt xích`,
+          `Phá vỡ liên kết π trong mỗi phân tử C=C để các monomer nối tiếp nhau thành mạch polymer rất dài mà không tách ra phân tử nhỏ nào`,
+          `Phá vỡ liên kết C–H giải phóng khí H₂`,
+          `Chỉ xảy ra giữa ethene và alkane`
+        ],
+        answer: 1,
+        explain: `Addition polymerisation chỉ phá vỡ liên kết π của mỗi C=C và nối các monomer trực tiếp với nhau, hiệu suất nguyên tử (atom economy) bằng 100%, không tạo sản phẩm phụ.`
+      },
+      {
+        id: `P2-Q34`, part: 2, num: 34, type: `cloze`, topic: `Đơn vị lặp lại Polymer`,
+        prompt: `Viết công thức cấu tạo thu gọn của đơn vị lặp lại (repeat unit) của poly(propene) (dùng dạng –CH(CH3)CH2– hoặc –CH2CH(CH3)–): _____.`,
+        hint: `Nhập dạng –CH(CH3)CH2– (không cần dấu ngoặc vuông và chữ n)`,
+        answer: [`-ch(ch3)ch2-`, `-ch2ch(ch3)-`, `–ch(ch3)ch2–`, `–ch2ch(ch3)–`, `ch(ch3)ch2`, `ch2ch(ch3)`],
+        explain: `Khi vẽ đúng cấu trúc mắt xích poly(propene), mạch chính luôn chỉ có 2 nguyên tử carbon (từ C=C của propene), còn nhóm –CH₃ rẽ nhánh xuống dưới/trên: –[CH(CH₃)–CH₂]–ₙ.`
+      },
+      {
+        id: `P2-Q35`, part: 2, num: 35, type: `mcq`, topic: `Xác định Monomer từ Polymer`,
+        prompt: `Một đoạn mạch polymer có cấu trúc: –CH₂–CHCl–CH₂–CHCl–CH₂–CHCl–. Monomer dùng để tổng hợp polymer này là gì?`,
+        options: [
+          `1,2-dichloroethene`,
+          `Chloroethene (CH₂=CHCl)`,
+          `Chloromethane`,
+          `1-chloropropene`
+        ],
+        answer: 1,
+        explain: `Lấy 2 nguyên tử C liên tiếp trên mạch chính (–CH₂–CHCl–) rồi khôi phục lại liên kết đôi C=C giữa chúng → CH₂=CHCl (chloroethene), tạo ra PVC: poly(chloroethene).`
+      },
+      {
+        id: `P2-Q36`, part: 2, num: 36, type: `mcq`, topic: `Xử lý rác thải Poly(alkene)`,
+        prompt: `Tại sao rác thải nhựa poly(alkene) như poly(ethene) và poly(propene) lại rất khó phân hủy trong môi trường tự nhiên?`,
+        options: [
+          `Vì chúng tan hoàn toàn trong nước biển`,
+          `Vì mạch carbon dài chỉ toàn liên kết đơn C–C và C–H rất bền và không phân cực nên trơ về mặt hóa học và không bị vi sinh vật phân hủy sinh học (non-biodegradable)`,
+          `Vì chúng chứa nhiều nhóm ester dễ bay hơi`,
+          `Vì chúng tự cháy ở nhiệt độ phòng`
+        ],
+        answer: 1,
+        explain: `Poly(alkene) thực chất giống như các alkane mạch siêu dài: các liên kết C–C và C–H rất bền, không phân cực, không bị thủy phân hay phân hủy bởi enzyme của vi khuẩn.`
+      },
+      {
+        id: `P2-Q37`, part: 2, num: 37, type: `mcq`, topic: `Xử lý rác thải Polymer`,
+        prompt: `Nguy cơ môi trường lớn nhất khi đốt (incineration) rác thải nhựa PVC (poly(chloroethene)) là gì?`,
+        options: [
+          `Giải phóng khí độc hại như hydrogen chloride (HCl) và các hợp chất dioxin gây ăn mòn và ngộ độc`,
+          `Chỉ tạo ra nước tinh khiết`,
+          `Tạo ra phân bón giàu đạm`,
+          `Làm giảm nồng độ CO₂ trong khí quyển`
+        ],
+        answer: 0,
+        explain: `Sách giáo khoa 9701 (trang 213): Khi đốt cháy PVC có chứa clo, sản phẩm cháy sinh ra khí HCl ăn mòn, độc hại và nguy cơ tạo dioxin nếu nhiệt độ đốt không đủ cao.`
+      },
+      {
+        id: `P2-Q38`, part: 2, num: 38, type: `mcq`, topic: `Điều chế Alkene`,
+        prompt: `Có thể điều chế propene từ 1-bromopropane (CH₃CH₂CH₂Br) bằng phản ứng tách (elimination) với tác nhân và điều kiện nào?`,
+        options: [
+          `NaOH trong nước (aqueous NaOH), đun nóng nhẹ`,
+          `NaOH trong ethanol (ethanolic NaOH), đun nóng hồi lưu`,
+          `H₂O, xúc tác H₃PO₄ ở 300 °C`,
+          `Br₂ trong CCl₄ ở nhiệt độ phòng`
+        ],
+        answer: 1,
+        explain: `Syllabus 9701 (14.2.1a): Tách HX từ halogenoalkane cần NaOH (hoặc KOH) hòa tan trong ethanol (ethanolic NaOH) và đun nóng. Lưu ý: NaOH trong nước sẽ gây phản ứng thế tạo alcohol!`
+      },
+      {
+        id: `P2-Q39`, part: 2, num: 39, type: `mcq`, topic: `Điều chế Alkene`,
+        prompt: `Phản ứng tách nước (dehydration) của ethanol (C₂H₅OH) tạo thành ethene (C₂H₄) và H₂O sử dụng chất xúc tác nào theo chuẩn 9701?`,
+        options: [
+          `Bột Ni nung nóng ở 140 °C`,
+          `Đun nóng với chất xúc tác Al₂O₃ (nhôm oxit) hoặc axit đặc (H₂SO₄ đặc / H₃PO₄ đặc)`,
+          `Dung dịch KMnO₄ loãng`,
+          `Ánh sáng UV`
+        ],
+        answer: 1,
+        explain: `Syllabus 9701 (14.2.1b): Khử nước alcohol bằng cách dẫn hơi alcohol qua xúc tác Al₂O₃ nung nóng (khoảng 350 °C) hoặc đun với H₂SO₄ đặc (khoảng 170 °C).`
+      },
+      {
+        id: `P2-Q40`, part: 2, num: 40, type: `cloze`, topic: `Đồng phân hình học cis/trans`,
+        prompt: `Trong phân tử but-2-ene, sự có mặt của liên kết _____ ngăn cản sự quay tự do quanh trục nối hai nguyên tử carbon của C=C, tạo ra hai đồng phân hình học cis và trans.`,
+        hint: `Nhập pi hoặc sigma`,
+        answer: [`pi`, `π`],
+        explain: `Quay quanh liên kết C=C sẽ làm phá vỡ sự xen phủ bên của hai orbital p tạo liên kết π, đòi hỏi năng lượng rất lớn nên ở nhiệt độ phòng không xảy ra sự tự chuyển hóa giữa cis và trans.`
+      },
+      {
+        id: `P2-Q41`, part: 2, num: 41, type: `mcq`, topic: `Đồng phân hình học cis/trans`,
+        prompt: `Trong các alkene công thức C₄H₈ sau đây, chất nào tồn tại đồng phân hình học (cis–trans isomerism)?`,
+        options: [
+          `But-1-ene`,
+          `But-2-ene`,
+          `2-methylpropene`,
+          `Cyclobutane`
+        ],
+        answer: 1,
+        explain: `Điều kiện để có đồng phân cis–trans ở alkene là mỗi nguyên tử C mang nối đôi C=C phải liên kết với 2 nhóm khác nhau. Chỉ có but-2-ene (CH₃CH=CHCH₃) thỏa mãn điều kiện này.`
+      },
+      {
+        id: `P2-Q42`, part: 2, num: 42, type: `mcq`, topic: `Cấu trúc không gian Ethene`,
+        prompt: `Tại sao góc liên kết H–C–H thực tế trong phân tử ethene là khoảng 117° thay vì đúng 120°?`,
+        options: [
+          `Do ethene là phân tử tứ diện`,
+          `Do mật độ electron cao của liên kết đôi C=C (gồm σ và π) đẩy các liên kết đơn C–H mạnh hơn lực đẩy giữa hai liên kết đơn C–H với nhau`,
+          `Do nguyên tử H mang điện tích âm`,
+          `Do liên kết C–H là liên kết đôi`
+        ],
+        answer: 1,
+        explain: `Sách Cambridge AS Chemistry (trang 58): 4 electron của liên kết C=C chiếm vùng không gian lớn hơn, đẩy 2 cặp electron liên kết C–H lại gần nhau hơn một chút, thu hẹp góc H–C–H xuống ~117° (và góc H–C=C là ~121.5°).`
+      },
+      {
+        id: `P2-Q43`, part: 2, num: 43, type: `mcq`, topic: `Cộng HX vào hợp chất có nhóm hút e`,
+        prompt: `Trong phân tử propene, tại sao khi cộng với HBr ở điều kiện thường, brom lại ưu tiên vào C2 hơn C1?`,
+        options: [
+          `Vì nhóm –CH₃ gây hiệu ứng +I làm bền hóa carbocation bậc 2 tại C2 so với carbocation bậc 1 tại C1`,
+          `Vì C1 không có khả năng tạo liên kết với Br`,
+          `Vì phản ứng xảy ra theo cơ chế gốc tự do`,
+          `Vì Br⁻ chỉ tấn công vào carbon có nhiều hydrogen nhất`
+        ],
+        answer: 0,
+        explain: `Đây là cách giải thích chuẩn Cambridge 9701 (14.2.5) cho quy tắc Markovnikov: con đường đi qua trung gian carbocation bậc 2 bền hơn (nhờ 2 nhóm alkyl đẩy e +I) có năng lượng hoạt hóa thấp hơn nên xảy ra nhanh hơn.`
+      },
+      {
+        id: `P2-Q44`, part: 2, num: 44, type: `cloze`, topic: `Đồng phân Alkene C₄H₈`,
+        prompt: `Có tổng cộng bao nhiêu đồng phân alkene mạch hở (tính cả đồng phân hình học cis/trans) ứng với công thức phân tử C₄H₈?`,
+        hint: `Liệt kê: but-1-ene, cis-but-2-ene, trans-but-2-ene, ...`,
+        answer: [`4`],
+        explain: `Có 4 đồng phân alkene mạch hở của C₄H₈: (1) but-1-ene, (2) cis-but-2-ene, (3) trans-but-2-ene, (4) 2-methylpropene.`
+      },
+      {
+        id: `P2-Q45`, part: 2, num: 45, type: `mcq`, topic: `Tính toán cộng Bromine`,
+        prompt: `Cho 4.20 g một alkene đơn chức mạch hở X tác dụng vừa đủ với 16.0 g Br₂ trong dung môi trơ (Aᵣ: C = 12.0, H = 1.0, Br = 80.0). Công thức phân tử của X là gì?`,
+        options: [`C₂H₄`, `C₃H₆`, `C₄H₈`, `C₅H₁₀`],
+        answer: 1,
+        explain: `n(Br₂) = 16.0 / 160.0 = 0.10 mol → n(alkene) = 0.10 mol → Mᵣ(X) = 4.20 / 0.10 = 42.0. Với CₙH₂ₙ: 14n = 42 → n = 3 (propene, C₃H₆).`
+      },
+      {
+        id: `P2-Q46`, part: 2, num: 46, type: `mcq`, topic: `Cộng HX theo tốc độ phản ứng`,
+        prompt: `Khi cho ethene phản ứng ở nhiệt độ phòng lần lượt với HF, HCl, HBr, HI, thứ tự khả năng phản ứng từ nhanh nhất đến chậm nhất là gì?`,
+        options: [
+          `HF > HCl > HBr > HI`,
+          `HI > HBr > HCl > HF`,
+          `HCl > HBr > HI > HF`,
+          `Tốc độ bằng nhau hoàn toàn`
+        ],
+        answer: 1,
+        explain: `Giai đoạn quyết định tốc độ là bước phân cắt liên kết H–X. Độ bền liên kết H–X giảm dần từ H–F đến H–I (H–I yếu nhất, dễ đứt nhất) nên tốc độ phản ứng tăng dần: HF < HCl < HBr < HI.`
+      },
+      {
+        id: `P2-Q47`, part: 2, num: 47, type: `cloze`, topic: `Oxi hóa KMnO₄ đặc nóng`,
+        prompt: `Nếu một alkene đối xứng khi oxi hóa bằng KMnO₄ đặc nóng tạo ra duy nhất một sản phẩm là butanone (CH₃COCH₂CH₃), thì số nguyên tử carbon trong phân tử alkene ban đầu là _____.`,
+        hint: `Butanone có 4 C; alkene đối xứng tách đôi thành 2 phân tử butanone`,
+        answer: [`8`],
+        explain: `Hai mảnh giống nhau mỗi mảnh 4C nối với nhau qua C=C tại vị trí nhóm carbonyl → alkene ban đầu là 3,4-dimethylhex-3-ene (C₈H₁₆), có 8 nguyên tử carbon.`
+      },
+      {
+        id: `P2-Q48`, part: 2, num: 48, type: `mcq`, topic: `Tách nước Alcohol bất đối`,
+        prompt: `Khi đun nóng butan-2-ol với xúc tác Al₂O₃, thu được hỗn hợp alkene gồm các chất nào (chỉ xét đồng phân cấu tạo)?`,
+        options: [
+          `Chỉ có but-1-ene`,
+          `Chỉ có but-2-ene`,
+          `Cả but-1-ene và but-2-ene`,
+          `2-methylpropene`
+        ],
+        answer: 2,
+        explain: `Nhóm –OH ở C2 có thể tách cùng H ở C1 (tạo but-1-ene) hoặc cùng H ở C3 (tạo cis/trans-but-2-ene).`
+      },
+      {
+        id: `P2-Q49`, part: 2, num: 49, type: `mcq`, topic: `Hydro hóa không hoàn toàn`,
+        prompt: `Một hợp chất hữu cơ có công thức phân tử C₆H₈ phản ứng vừa đủ với 2 mol H₂ khi có mặt xúc tác Ni, nhiệt độ tạo cyclohexane (C₆H₁₂). Trong phân tử chất này có thể chứa gì?`,
+        options: [
+          `1 vòng và 2 liên kết đôi C=C`,
+          `Mạch hở và 1 liên kết đôi C=C`,
+          `1 vòng và 1 liên kết đôi C=C`,
+          `Chỉ toàn liên kết đơn`
+        ],
+        answer: 0,
+        explain: `Độ bất bão hòa (IHD) của C₆H₈ là (2×6 + 2 − 8)/2 = 3. Vì cộng tối đa 2 mol H₂ để thành cyclohexane (C₆H₁₂, có 1 vòng), nên C₆H₈ có 1 vòng và 2 liên kết đôi C=C.`
+      },
+      {
+        id: `P2-Q50`, part: 2, num: 50, type: `cloze`, topic: `Trùng hợp cộng`,
+        prompt: `Hoàn thành tên của monomer dùng để điều chế PTFE (Teflon, có đơn vị lặp lại –CF₂–CF₂–): _____ethene.`,
+        hint: `4 nguyên tử F thay cho 4 H nên tiền tố là tetrafluoro...`,
+        answer: [`tetrafluoro`, `tetrafluoroethene`],
+        explain: `Monomer là CF₂=CF₂, tên gọi là tetrafluoroethene.`
+      },
+
+      // ==================== PHẦN 3: PHỐI HỢP & NHẬN BIẾT (20 CÂU) ====================
+      {
+        id: `P3-Q1`, part: 3, num: 1, type: `mcq`, topic: `Thí nghiệm nhận biết C=C`,
+        prompt: `Theo chuẩn Cambridge AS Level Chemistry 9701 (14.2.3), thuốc thử đơn giản và chuẩn xác nhất trong phòng thí nghiệm để phân biệt cyclohexane (alkane vòng) và cyclohexene (alkene vòng) là gì?`,
+        options: [
+          `Lắc với dung dịch nước bromine (aqueous bromine, Br₂(aq)) ở nhiệt độ phòng trong bóng tối/ánh sáng dịu`,
+          `Cho tác dụng với kim loại Na`,
+          `Đo nhiệt độ sôi bằng nhiệt kế thường`,
+          `Nhỏ giấy quỳ tím ẩm`
+        ],
+        answer: 0,
+        explain: `Cyclohexene có liên kết C=C sẽ làm mất màu da cam/vàng của nước bromine ngay ở nhiệt độ phòng; cyclohexane không phản ứng nên lớp bromine vẫn giữ nguyên màu cam.`
+      },
+      {
+        id: `P3-Q2`, part: 3, num: 2, type: `cloze`, topic: `Hiện tượng nhận biết`,
+        prompt: `Điền từ mô tả hiện tượng chuẩn bằng tiếng Anh hoặc tiếng Việt: Khi sục khí propene vào nước bromine, dung dịch màu cam sẽ chuyển thành không màu, tức là nước bromine bị _____ (tiếng Anh: decolourised / tiếng Việt: mất màu).`,
+        hint: `Nhập "mất màu" hoặc "decolourised"`,
+        answer: [`mất màu`, `decolourised`, `decolorised`, `mat mau`],
+        explain: `Trong bài thi 9701, thí sinh cần ghi rõ "bromine water is decolourised / turns from orange to colourless" (tránh chỉ viết "turns clear" vì dung dịch ban đầu vốn đã trong suốt).`
+      },
+      {
+        id: `P3-Q3`, part: 3, num: 3, type: `mcq`, topic: `Thí nghiệm nhận biết với KMnO₄`,
+        prompt: `Nếu dùng dung dịch KMnO₄ loãng, lạnh có axit hóa để phân biệt khí ethane và khí ethene, hiện tượng quan sát được là gì?`,
+        options: [
+          `Cả hai đều làm mất màu tím của KMnO₄`,
+          `Ethene làm mất màu tím nhạt của dung dịch KMnO₄ (tạo dung dịch không màu), còn ethane không phản ứng (giữ nguyên màu tím)`,
+          `Ethane làm KMnO₄ chuyển sang màu xanh lục`,
+          `Ethene tạo kết tủa bạc`
+        ],
+        answer: 1,
+        explain: `KMnO₄ loãng lạnh oxi hóa ethene thành ethane-1,2-diol nên màu tím nhạt của MnO₄⁻ biến mất (tạo Mn²⁺ gần như không màu). Ethane trơ nên không làm đổi màu dung dịch.`
+      },
+      {
+        id: `P3-Q4`, part: 3, num: 4, type: `mcq`, topic: `So sánh cấu trúc sp³ vs sp²`,
+        prompt: `So sánh hình học phân tử của ethane (C₂H₆) và ethene (C₂H₄) quanh các nguyên tử carbon. Phát biểu nào đúng?`,
+        eq: `Ethane (sp³): góc ~109.5°  vs.  Ethene (sp²): góc ~120° (thực tế H-C-H 117°)`,
+        options: [
+          `Ethane là phân tử phẳng, ethene là phân tử tứ diện`,
+          `Trong ethane, mỗi C có cấu trúc tứ diện (109.5°, sp³) và các nhóm quay tự do quanh C–C; trong ethene, tất cả 6 nguyên tử nằm trên một mặt phẳng (planar, sp², ~120°) và bị hạn chế quay bởi liên kết π`,
+          `Cả ethane và ethene đều có góc liên kết 109.5°`,
+          `Cả hai phân tử đều không có liên kết σ`
+        ],
+        answer: 1,
+        explain: `Ethane có các C lai hóa sp³ (tứ diện, 109.5°, quay tự do quanh trục σ). Ethene có 2 C lai hóa sp² nên 6 nguyên tử đồng phẳng (planar) giúp hai orbital p song song xen phủ bên tối đa tạo liên kết π, góc ~120°.`
+      },
+      {
+        id: `P3-Q5`, part: 3, num: 5, type: `cloze`, topic: `Góc liên kết & Hình học`,
+        prompt: `Trong phân tử propene (CH₃–CH=CH₂), có 1 nguyên tử carbon lai hóa sp³ với góc liên kết xấp xỉ _____ độ và 2 nguyên tử carbon lai hóa sp² với góc liên kết xấp xỉ 120 độ.`,
+        hint: `Nhập góc liên kết tứ diện chuẩn (ví dụ: 109.5)`,
+        answer: [`109.5`],
+        explain: `Carbon của nhóm –CH₃ tạo 4 liên kết đơn (sp³, góc 109.5°), còn hai carbon của nhóm –CH=CH₂ tạo 3 liên kết σ và 1 π (sp², góc ~120°).`
+      },
+      {
+        id: `P3-Q6`, part: 3, num: 6, type: `mcq`, topic: `So sánh cơ chế phản ứng`,
+        prompt: `So sánh loại cơ chế phản ứng đặc trưng của alkane với Br₂ (tia UV) và alkene với Br₂ (nhiệt độ phòng):`,
+        options: [
+          `Alkane: thế nucleophile; Alkene: thế electrophile`,
+          `Alkane: thế gốc tự do (free-radical substitution, homolytic fission); Alkene: cộng electrophile (electrophilic addition, heterolytic fission)`,
+          `Cả hai đều là phản ứng cộng gốc tự do`,
+          `Alkane: cộng electrophile; Alkene: thế gốc tự do`
+        ],
+        answer: 1,
+        explain: `Alkane bão hòa, không phân cực nên chỉ phản ứng thế gốc tự do nhờ phân cắt đồng li (UV). Alkene giàu mật độ electron ở C=C nên phản ứng cộng electrophile qua phân cắt dị li.`
+      },
+      {
+        id: `P3-Q7`, part: 3, num: 7, type: `mcq`, topic: `Chuỗi chuyển hóa đa bước`,
+        prompt: `Xét sơ đồ chuyển hóa: Ethene —(Bước 1)→ Chloroethane —(Bước 2)→ Ethene. Tác nhân và điều kiện của Bước 1 và Bước 2 lần lượt là gì?`,
+        options: [
+          `Bước 1: Cl₂ / UV; Bước 2: H₂O(g) / H₃PO₄`,
+          `Bước 1: HCl(g) ở nhiệt độ phòng; Bước 2: NaOH trong ethanol, đun nóng`,
+          `Bước 1: Cl₂(aq); Bước 2: NaOH trong nước, đun nóng`,
+          `Bước 1: HCl(g); Bước 2: H₂SO₄ loãng`
+        ],
+        answer: 1,
+        explain: `Bước 1 là cộng electrophile: CH₂=CH₂ + HCl(g) → CH₃CH₂Cl. Bước 2 là tách HCl (elimination): CH₃CH₂Cl + NaOH(ethanolic) → CH₂=CH₂ + NaCl + H₂O.`
+      },
+      {
+        id: `P3-Q8`, part: 3, num: 8, type: `cloze`, topic: `Chuỗi chuyển hóa đa bước`,
+        prompt: `Trong sơ đồ: Decane (C₁₀H₂₂) —[Al₂O₃, nhiệt]→ Octane + X —[H₂O(g), H₃PO₄, 300 °C]→ Y. Tên IUPAC của chất Y là _____.`,
+        hint: `X là ethene (C₂H₄), cộng hơi nước tạo alcohol 2 carbon`,
+        answer: [`ethanol`],
+        explain: `C₁₀H₂₂ → C₈H₁₈ + C₂H₄ (X). Ethene cộng hơi nước tạo ethanol (C₂H₅OH, chất Y).`
+      },
+      {
+        id: `P3-Q9`, part: 3, num: 9, type: `mcq`, topic: `Chuỗi chuyển hóa đa bước`,
+        prompt: `Muốn điều chế 1,2-dibromoethane từ ethane (C₂H₆) với hiệu suất và độ chọn lọc hợp lý qua 3 bước: Ethane → Bromoethane → Ethene → 1,2-dibromoethane. Tác nhân cho 3 bước lần lượt là:`,
+        options: [
+          `(1) Br₂ / UV; (2) NaOH(aq) đun; (3) HBr`,
+          `(1) Br₂ / UV (dư ethane); (2) NaOH trong ethanol, đun nóng; (3) Br₂(aq) hoặc Br₂/CCl₄`,
+          `(1) HBr; (2) Al₂O₃ đun; (3) Br₂ / UV`,
+          `(1) Br₂(aq); (2) H₂/Ni; (3) Br₂`
+        ],
+        answer: 1,
+        explain: `Bước 1: thế gốc tự do (Br₂, UV) tạo C₂H₅Br; Bước 2: tách HBr bằng NaOH/ethanol đun nóng tạo C₂H₄; Bước 3: cộng Br₂ ở t° phòng tạo CH₂BrCH₂Br.`
+      },
+      {
+        id: `P3-Q10`, part: 3, num: 10, type: `mcq`, topic: `Phân biệt phản ứng thế vs cộng`,
+        prompt: `Cho hai ống nghiệm đựng hexane và hex-1-ene. Nhỏ vài giọt dung dịch Br₂ trong CCl₄ vào cả hai ống và để trong bóng tối. Điều gì xảy ra nếu đưa ống chứa hexane ra ánh sáng mặt trời mạnh?`,
+        options: [
+          `Ống hex-1-ene mất màu ngay trong tối (không sinh HBr); ống hexane chỉ mất màu khi ra nắng và có khí HBr làm quỳ tím ẩm hóa đỏ`,
+          `Cả hai ống đều không mất màu`,
+          `Cả hai ống đều giải phóng khí HBr`,
+          `Ống hex-1-ene chỉ mất màu khi có tia UV`
+        ],
+        answer: 0,
+        explain: `Đây là điểm phân biệt kinh điển: phản ứng cộng Br₂ vào alkene không sinh ra HBr (chỉ tạo dibromoalkane); còn phản ứng thế gốc tự do của alkane ngoài nắng vừa mất màu Br₂ vừa giải phóng khí axit HBr!`
+      },
+      {
+        id: `P3-Q11`, part: 3, num: 11, type: `cloze`, topic: `Đếm liên kết σ và π`,
+        prompt: `Đếm tổng số liên kết sigma (σ) và liên kết pi (π) trong một phân tử propene (CH₃–CH=CH₂). Tổng số liên kết σ là _____ (nhập 1 số nguyên).`,
+        hint: `Propene có 6 liên kết C–H, 1 liên kết đơn C–C và 1 liên kết đôi C=C (chứa 1σ + 1π)`,
+        answer: [`8`],
+        explain: `Số liên kết σ = 6 (từ C–H) + 1 (từ C–C) + 1 (trong C=C) = 8 liên kết σ (và 1 liên kết π).`
+      },
+      {
+        id: `P3-Q12`, part: 3, num: 12, type: `mcq`, topic: `Đốt cháy hỗn hợp`,
+        prompt: `Đốt cháy hoàn toàn 1 mol hydrocarbon X thu được số mol CO₂ BẰNG đúng số mol H₂O (n(CO₂) = n(H₂O)). X có thể thuộc dãy đồng đẳng nào?`,
+        options: [
+          `Alkane mạch hở`,
+          `Alkene có 1 nối đôi mạch hở (hoặc cycloalkane)`,
+          `Alkane phân nhánh bất kỳ`,
+          `Chỉ có methane`
+        ],
+        answer: 1,
+        explain: `CₙH₂ₙ + 1.5n O₂ → n CO₂ + n H₂O. Còn alkane mạch hở CₙH₂ₙ₊₂ luôn cho n(H₂O) > n(CO₂).`
+      },
+      {
+        id: `P3-Q13`, part: 3, num: 13, type: `mcq`, topic: `Sơ đồ chuyển hóa & Độ bền`,
+        prompt: `Cho sơ đồ: Propan-1-ol —(Al₂O₃, 350 °C)→ Alkene A —(HBr)→ Sản phẩm chính B. Chất B là gì?`,
+        options: [
+          `1-bromopropane`,
+          `2-bromopropane`,
+          `1,2-dibromopropane`,
+          `Propane`
+        ],
+        answer: 1,
+        explain: `Propan-1-ol bị tách nước tạo propene (A). Propene cộng HBr theo Markovnikov (qua carbocation 2°) tạo sản phẩm chính là 2-bromopropane (B).`
+      },
+      {
+        id: `P3-Q14`, part: 3, num: 14, type: `mcq`, topic: `Phản ứng đốt cháy so sánh`,
+        prompt: `Trong cùng điều kiện, khi đốt cháy ethene và ethane trong không khí, ngọn lửa của ethene thường có nhiều muội than (sooty flame) hơn ethane. Nguyên nhân hóa học chính là gì?`,
+        options: [
+          `Phần trăm khối lượng carbon trong ethene (85.7%) cao hơn trong ethane (80.0%), dễ xảy ra cháy không hoàn toàn tạo muội carbon`,
+          `Ethene nhẹ hơn không khí nên cháy nhanh hơn`,
+          `Ethane không chứa carbon`,
+          `Ethene phản ứng với nitrogen trong không khí`
+        ],
+        answer: 0,
+        explain: `Hydrocarbon không no có tỉ lệ %C cao hơn alkane tương ứng; khi đốt trong không khí (thiếu O₂ cục bộ), dễ tạo hạt carbon chưa cháy hết gây ngọn lửa vàng sáng và có khói đen.`
+      },
+      {
+        id: `P3-Q15`, part: 3, num: 15, type: `cloze`, topic: `Phân tích sơ đồ chuyển hóa`,
+        prompt: `Một hợp chất hữu cơ Z làm mất màu nước bromine và khi đun nóng với KMnO₄ đặc nóng tạo ra ethanoic acid (CH₃COOH) và propanone ((CH₃)₂CO). Công thức phân tử của Z là _____ (dạng C5H10).`,
+        hint: `Ethanoic acid (2C) + propanone (3C) → tổng số carbon của Z là 5`,
+        answer: [`c5h10`],
+        explain: `Ghép hai nửa CH₃CH= và =C(CH₃)₂ thu được CH₃CH=C(CH₃)₂ (2-methylbut-2-ene), công thức phân tử C₅H₁₀.`
+      },
+      {
+        id: `P3-Q16`, part: 3, num: 16, type: `mcq`, topic: `Nhận biết hỗn hợp khí`,
+        prompt: `Có một hỗn hợp khí gồm methane (CH₄) và ethene (C₂H₄). Làm thế nào để loại bỏ hoàn toàn ethene và thu được khí methane tinh khiết (không lẫn khí mới)?`,
+        options: [
+          `Dẫn hỗn hợp qua dung dịch nước bromine dư (hoặc KMnO₄ dư), sau đó làm khô khí thoát ra`,
+          `Đốt cháy hỗn hợp trong khí oxygen`,
+          `Chiếu tia UV vào hỗn hợp chứa dư Cl₂`,
+          `Dẫn hỗn hợp qua bột Ni nung nóng`
+        ],
+        answer: 0,
+        explain: `Ethene phản ứng cộng hoàn toàn với nước bromine tạo chất lỏng 1,2-dibromoethane không bay hơi ở nhiệt độ phòng (hoặc bị KMnO₄ oxi hóa tạo diol tan trong nước), trong khi methane không phản ứng và thoát ra nguyên vẹn.`
+      },
+      {
+        id: `P3-Q17`, part: 3, num: 17, type: `mcq`, topic: `Phân biệt đồng phân C₃H₆`,
+        prompt: `Propene (CH₃CH=CH₂) và cyclopropane (vòng 3 cạnh, C₃H₆) là hai đồng phân chức của nhau. Thuốc thử nào phân biệt được hai chất khí này?`,
+        options: [
+          `Đốt cháy hoàn toàn rồi cân lượng CO₂ sinh ra`,
+          `Sục vào dung dịch KMnO₄ loãng lạnh có axit (propene làm mất màu tím, cyclopropane không làm mất màu)`,
+          `Xác định khối lượng mol phân tử bằng khối phổ`,
+          `Cho tác dụng với dung dịch NaOH loãng`
+        ],
+        answer: 1,
+        explain: `Cả hai đều có công thức C₃H₆ nên cùng Mᵣ và cho cùng tỉ lệ CO₂/H₂O khi cháy. Tuy nhiên chỉ propene có nối đôi C=C nên làm mất màu dung dịch KMnO₄ loãng lạnh ngay lập tức.`
+      },
+      {
+        id: `P3-Q18`, part: 3, num: 18, type: `cloze`, topic: `Mắt xích & Phản ứng đa bước`,
+        prompt: `Cho sơ đồ: Ethane —(1) Cl₂, UV→ Chloroethane —(2) NaOH/ethanol, đun→ Ethene —(3) trùng hợp→ Poly(ethene). Loại phản ứng ở Bước (2) là phản ứng _____ (tiếng Anh: elimination / tiếng Việt: tách).`,
+        hint: `Nhập "elimination" hoặc "tách"`,
+        answer: [`elimination`, `tách`, `tach`],
+        explain: `Bước (1) là thế gốc tự do (free-radical substitution); Bước (2) là phản ứng tách (elimination) loại HCl; Bước (3) là trùng hợp cộng (addition polymerisation).`
+      },
+      {
+        id: `P3-Q19`, part: 3, num: 19, type: `mcq`, topic: `Kiểm tra góc liên kết tổng hợp`,
+        prompt: `Xét phân tử but-1-ene (CH₃–CH₂–CH=CH₂). Các nguyên tử carbon ở vị trí C1, C2, C3, C4 có trạng thái lai hóa tương ứng theo thứ tự từ C1 đến C4 là gì?`,
+        options: [
+          `sp³, sp³, sp², sp²`,
+          `sp², sp², sp³, sp³`,
+          `sp², sp³, sp², sp³`,
+          `sp, sp, sp³, sp³`
+        ],
+        answer: 1,
+        explain: `Đánh số từ đầu gần nối đôi: C1 (=CH₂) và C2 (–CH=) tham gia liên kết đôi nên lai hóa sp²; C3 (–CH₂–) và C4 (–CH₃) chỉ tạo 4 liên kết đơn nên lai hóa sp³.`
+      },
+      {
+        id: `P3-Q20`, part: 3, num: 20, type: `mcq`, topic: `Tổng hợp chuyển hóa & Nhận biết`,
+        prompt: `Một học sinh thực hiện phản ứng giữa 2-bromopropane và NaOH trong ethanol đun nóng, thu được khí A. Dẫn khí A qua dung dịch KMnO₄ loãng lạnh có axit thu được hợp chất hữu cơ B. Tên của A và B lần lượt là gì?`,
+        options: [
+          `A: Propane; B: Propan-2-ol`,
+          `A: Propene; B: Propane-1,2-diol`,
+          `A: Propene; B: Ethanoic acid + CO₂`,
+          `A: Propan-2-ol; B: Propanone`
+        ],
+        answer: 1,
+        explain: `2-bromopropane + ethanolic NaOH (đun nóng) thực hiện phản ứng tách HBr tạo khí propene (A). Propene tác dụng với KMnO₄ loãng lạnh tạo diol là propane-1,2-diol (B).`
+      }
+    ];
+
+    // =========================================================================
+    // STATE MANAGEMENT & PERSISTENCE (notebookAppApi)
+    // =========================================================================
+    const DEFAULT_STATE = {
+      studentName: ``,
+      activeTab: 1,
+      currentByTab: { 1: 0, 2: 0, 3: 0 },
+      filter: `all`,
+      viewMode: `single`,
+      answers: {},     // { [qId]: { userInput: number|string, isCorrect: boolean, unlocked: boolean } }
+      drafts: {},      // { [qId]: number|string } - lưu lựa chọn tạm trước khi bấm Kiểm tra
+      lastSavedAt: null
+    };
+
+    let appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+    let saveTimer = null;
+
+    function getTabQuestions(partNum) {
+      return QUESTIONS.filter(function(q) { return q.part === partNum; });
+    }
+
+    function getFilteredTabQuestions(partNum) {
+      const list = getTabQuestions(partNum);
+      if (appState.filter === `all`) return list;
+      if (appState.filter === `mcq`) return list.filter(function(q) { return q.type === `mcq`; });
+      if (appState.filter === `cloze`) return list.filter(function(q) { return q.type === `cloze`; });
+      if (appState.filter === `unanswered`) {
+        return list.filter(function(q) { return !(appState.answers[q.id] && appState.answers[q.id].unlocked); });
+      }
+      if (appState.filter === `wrong`) {
+        return list.filter(function(q) { return appState.answers[q.id] && appState.answers[q.id].unlocked && !appState.answers[q.id].isCorrect; });
+      }
+      return list;
+    }
+
+    function normalizeAnswerText(val) {
+      return String(val || ``)
+        .trim()
+        .toLowerCase()
+        .replace(/\s+/g, ` `)
+        .replace(/[−–—]/g, `-`);
+    }
+
+    function checkAnswerCorrect(q, userVal) {
+      if (q.type === `mcq`) {
+        return Number(userVal) === Number(q.answer);
+      }
+      const norm = normalizeAnswerText(userVal);
+      if (!norm) return false;
+      for (let i = 0; i < q.answer.length; i++) {
+        if (norm === normalizeAnswerText(q.answer[i])) return true;
+      }
+      return false;
+    }
+
+    function formatCorrectAnswerDisplay(q) {
+      if (q.type === `mcq`) {
+        const letters = [`A`, `B`, `C`, `D`];
+        return letters[q.answer] + `. ` + q.options[q.answer];
+      }
+      return q.answer[0];
+    }
+
+    async function persistState(immediate) {
+      const statusText = document.getElementById(`save-status-text`);
+      if (statusText) statusText.textContent = `Đang lưu tiến độ...`;
+
+      appState.lastSavedAt = new Date().toISOString();
+
+      const doSave = async function() {
+        try {
+          if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+            await window.notebookAppApi.setAppState(appState);
+          }
+          if (statusText) {
+            const t = new Date();
+            const hh = String(t.getHours()).padStart(2, `0`);
+            const mm = String(t.getMinutes()).padStart(2, `0`);
+            const ss = String(t.getSeconds()).padStart(2, `0`);
+            statusText.textContent = `Đã tự động lưu lúc ` + hh + `:` + mm + `:` + ss;
+          }
+        } catch (err) {
+          if (statusText) statusText.textContent = `Lưu cục bộ trong phiên (chưa đồng bộ host)`;
+        }
+      };
+
+      if (immediate) {
+        if (saveTimer) clearTimeout(saveTimer);
+        await doSave();
+      } else {
+        if (saveTimer) clearTimeout(saveTimer);
+        saveTimer = setTimeout(doSave, 250);
+      }
+    }
+
+    // =========================================================================
+    // EVENT HANDLERS (HOISTED FUNCTIONS)
+    // =========================================================================
+    function handleStudentNameChange(val) {
+      appState.studentName = val;
+      persistState(false);
+      if (document.getElementById(`report-panel`) && document.getElementById(`report-panel`).classList.contains(`is-open`)) {
+        renderReport();
+      }
+    }
+
+    function switchTab(partNum) {
+      appState.activeTab = partNum;
+      for (let p = 1; p <= 3; p++) {
+        const btn = document.getElementById(`tab-btn-` + p);
+        if (btn) {
+          if (p === partNum) {
+            btn.classList.add(`is-active`);
+            btn.setAttribute(`aria-selected`, `true`);
+          } else {
+            btn.classList.remove(`is-active`);
+            btn.setAttribute(`aria-selected`, `false`);
+          }
+        }
+      }
+      hideStageNotice();
+      renderAll();
+      persistState(false);
+    }
+
+    function setFilter(filterKey) {
+      appState.filter = filterKey;
+      const keys = [`all`, `unanswered`, `wrong`, `mcq`, `cloze`];
+      for (let i = 0; i < keys.length; i++) {
+        const el = document.getElementById(`filter-` + keys[i]);
+        if (el) {
+          if (keys[i] === filterKey) el.classList.add(`is-active`);
+          else el.classList.remove(`is-active`);
+        }
+      }
+      appState.currentByTab[appState.activeTab] = 0;
+      hideStageNotice();
+      renderStage();
+      renderMatrix();
+      persistState(false);
+    }
+
+    function setViewMode(mode) {
+      appState.viewMode = mode;
+      const vSingle = document.getElementById(`view-single`);
+      const vList = document.getElementById(`view-list`);
+      if (vSingle && vList) {
+        if (mode === `single`) {
+          vSingle.classList.add(`is-active`);
+          vList.classList.remove(`is-active`);
+        } else {
+          vList.classList.add(`is-active`);
+          vSingle.classList.remove(`is-active`);
+        }
+      }
+      renderStage();
+      persistState(false);
+    }
+
+    function jumpToQuestion(partNum, qId) {
+      if (appState.activeTab !== partNum) {
+        appState.activeTab = partNum;
+      }
+      // If current filter hides this question, reset filter to 'all'
+      let filtered = getFilteredTabQuestions(partNum);
+      let idx = filtered.findIndex(function(q) { return q.id === qId; });
+      if (idx === -1) {
+        appState.filter = `all`;
+        const keys = [`all`, `unanswered`, `wrong`, `mcq`, `cloze`];
+        for (let i = 0; i < keys.length; i++) {
+          const el = document.getElementById(`filter-` + keys[i]);
+          if (el) {
+            if (keys[i] === `all`) el.classList.add(`is-active`);
+            else el.classList.remove(`is-active`);
+          }
+        }
+        filtered = getFilteredTabQuestions(partNum);
+        idx = filtered.findIndex(function(q) { return q.id === qId; });
+      }
+      if (idx >= 0) {
+        appState.currentByTab[partNum] = idx;
+      }
+      if (appState.viewMode === `list`) {
+        const card = document.getElementById(`card-` + qId);
+        if (card) card.scrollIntoView({ behavior: `smooth`, block: `start` });
+      } else {
+        renderAll();
+      }
+      persistState(false);
+    }
+
+    function stepQuestion(delta) {
+      const filtered = getFilteredTabQuestions(appState.activeTab);
+      if (!filtered.length) return;
+      let next = (appState.currentByTab[appState.activeTab] || 0) + delta;
+      if (next < 0) next = 0;
+      if (next >= filtered.length) next = filtered.length - 1;
+      appState.currentByTab[appState.activeTab] = next;
+      hideStageNotice();
+      renderStage();
+      renderMatrix();
+      persistState(false);
+    }
+
+    function selectMcqOption(qId, optIdx) {
+      if (appState.answers[qId] && appState.answers[qId].unlocked) return;
+      appState.drafts[qId] = optIdx;
+      hideStageNotice();
+      renderStage();
+      persistState(false);
+    }
+
+    function updateClozeDraft(qId, val) {
+      if (appState.answers[qId] && appState.answers[qId].unlocked) return;
+      appState.drafts[qId] = val;
+      hideStageNotice();
+      persistState(false);
+    }
+
+    function submitQuestion(qId) {
+      const q = QUESTIONS.find(function(item) { return item.id === qId; });
+      if (!q) return;
+      if (appState.answers[qId] && appState.answers[qId].unlocked) return;
+
+      const draft = appState.drafts[qId];
+      if (q.type === `mcq`) {
+        if (draft === undefined || draft === null || draft === ``) {
+          showStageNotice(`Vui lòng chọn một phương án (A, B, C hoặc D) trước khi mở khóa đáp án và giải thích chi tiết.`);
+          return;
+        }
+      } else {
+        if (!draft || String(draft).trim().length === 0) {
+          showStageNotice(`Vui lòng nhập câu trả lời vào ô điền từ trước khi mở khóa đáp án và giải thích chi tiết.`);
+          return;
+        }
+      }
+
+      const isCorrect = checkAnswerCorrect(q, draft);
+      appState.answers[qId] = {
+        userInput: draft,
+        isCorrect: isCorrect,
+        unlocked: true
+      };
+      hideStageNotice();
+      renderAll();
+      persistState(true);
+    }
+
+    function handleClozeKeydown(event, qId) {
+      if (event.key === `Enter`) {
+        event.preventDefault();
+        submitQuestion(qId);
+      }
+    }
+
+    function handleResetProgress(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        const span = btn.querySelector(`span`);
+        if (span) span.textContent = `Bấm lần nữa để xác nhận xóa`;
+        setTimeout(function() {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            const s = btn.querySelector(`span`);
+            if (s) s.textContent = `Đặt lại tiến độ`;
+          }
+        }, 4000);
+        return;
+      }
+      btn.dataset.armed = `false`;
+      const span = btn.querySelector(`span`);
+      if (span) span.textContent = `Đặt lại tiến độ`;
+
+      const keepName = appState.studentName;
+      appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+      appState.studentName = keepName;
+      hideStageNotice();
+      renderAll();
+      persistState(true);
+    }
+
+    function toggleReportPanel() {
+      const panel = document.getElementById(`report-panel`);
+      if (!panel) return;
+      if (panel.classList.contains(`is-open`)) {
+        panel.classList.remove(`is-open`);
+      } else {
+        renderReport();
+        panel.classList.add(`is-open`);
+        panel.scrollIntoView({ behavior: `smooth`, block: `start` });
+      }
+    }
+
+    function printReport() {
+      renderReport();
+      const panel = document.getElementById(`report-panel`);
+      if (panel && !panel.classList.contains(`is-open`)) {
+        panel.classList.add(`is-open`);
+      }
+      window.print();
+    }
+
+    function exportReportCsv() {
+      const stats = computeStats();
+      const vCode = generateVerificationCode(stats);
+      const name = (appState.studentName || `Chưa nhập tên`).replace(/"/g, `""`);
+      const lines = [
+        `"BÁO CÁO LUYỆN TẬP CAMBRIDGE AS CHEMISTRY 9701 — ALKANE & ALKENE"`,
+        `"Học sinh","` + name + `"`,
+        `"Mã xác thực","` + vCode + `"`,
+        `"Thời gian xuất","` + new Date().toLocaleString(`vi-VN`) + `"`,
+        `"Tổng kết","` + stats.totalCorrect + `/120 (` + stats.totalAcc + `%)"`,
+        ``,
+        `"Mã câu","Phần","Chủ đề","Loại","Trạng thái","Kết quả","Trả lời của học sinh","Đáp án chuẩn"`
+      ];
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        const q = QUESTIONS[i];
+        const ans = appState.answers[q.id];
+        const status = ans && ans.unlocked ? `Đã mở khóa` : `Chưa làm`;
+        const res = ans && ans.unlocked ? (ans.isCorrect ? `Đúng` : `Sai`) : `--`;
+        let uStr = `--`;
+        if (ans && ans.unlocked) {
+          if (q.type === `mcq`) {
+            const letters = [`A`, `B`, `C`, `D`];
+            uStr = letters[ans.userInput] + `. ` + q.options[ans.userInput];
+          } else {
+            uStr = String(ans.userInput);
+          }
+        }
+        const cStr = ans && ans.unlocked ? formatCorrectAnswerDisplay(q) : `[Đang khóa]`;
+        lines.push(
+          `"` + q.id + `","Phần ` + q.part + `","` + q.topic + `","` + q.type.toUpperCase() + `","` + status + `","` + res + `","` + uStr.replace(/"/g, `""`) + `","` + cStr.replace(/"/g, `""`) + `"`
+        );
+      }
+      const csvContent = `\uFEFF` + lines.join(`\n`);
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: csvContent,
+          contentType: `text/csv`,
+          encoding: `UTF-8`,
+          filename: `bao-cao-9701-alkane-alkene-` + vCode + `.csv`
+        });
+      } else {
+        const blob = new Blob([csvContent], { type: `text/csv;charset=utf-8;` });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement(`a`);
+        a.href = url;
+        a.download = `bao-cao-9701-alkane-alkene-` + vCode + `.csv`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
+    }
+
+    function showStageNotice(msg) {
+      const box = document.getElementById(`stage-notice`);
+      if (!box) return;
+      box.textContent = msg;
+      box.classList.add(`is-visible`);
+    }
+
+    function hideStageNotice() {
+      const box = document.getElementById(`stage-notice`);
+      if (!box) return;
+      box.textContent = ``;
+      box.classList.remove(`is-visible`);
+    }
+
+    // =========================================================================
+    // COMPUTATIONS & VERIFICATION CODE
+    // =========================================================================
+    function computeStats() {
+      const parts = {
+        1: { name: `1. Tính chất hóa học Alkane`, total: 50, done: 0, correct: 0 },
+        2: { name: `2. Tính chất hóa học Alkene`, total: 50, done: 0, correct: 0 },
+        3: { name: `3. Phối hợp & Nhận biết Alkane – Alkene`, total: 20, done: 0, correct: 0 }
+      };
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        const q = QUESTIONS[i];
+        const a = appState.answers[q.id];
+        if (a && a.unlocked) {
+          parts[q.part].done += 1;
+          if (a.isCorrect) parts[q.part].correct += 1;
+        }
+      }
+      const totalDone = parts[1].done + parts[2].done + parts[3].done;
+      const totalCorrect = parts[1].correct + parts[2].correct + parts[3].correct;
+      const totalAcc = totalDone > 0 ? ((totalCorrect / totalDone) * 100).toFixed(1) : `0.0`;
+      const overallPct = ((totalCorrect / 120) * 100).toFixed(1);
+      return { parts: parts, totalDone: totalDone, totalCorrect: totalCorrect, totalAcc: totalAcc, overallPct: overallPct };
+    }
+
+    function generateVerificationCode(stats) {
+      const payload = [
+        normalizeAnswerText(appState.studentName || `anon`),
+        stats.parts[1].correct + `/` + stats.parts[1].done,
+        stats.parts[2].correct + `/` + stats.parts[2].done,
+        stats.parts[3].correct + `/` + stats.parts[3].done,
+        Object.keys(appState.answers).sort().join(`,`)
+      ].join(`|`);
+      let hash1 = 2166136261;
+      let hash2 = 5381;
+      for (let i = 0; i < payload.length; i++) {
+        const ch = payload.charCodeAt(i);
+        hash1 ^= ch;
+        hash1 = Math.imul(hash1, 16777619);
+        hash2 = Math.imul(hash2, 33) ^ ch;
+      }
+      const p1 = (hash1 >>> 0).toString(36).toUpperCase().padStart(4, `0`).slice(0, 4);
+      const p2 = (hash2 >>> 0).toString(36).toUpperCase().padStart(4, `0`).slice(0, 4);
+      const scoreTag = String(stats.totalCorrect).padStart(3, `0`) + String(stats.totalDone).padStart(3, `0`);
+      return `CAM9701-` + scoreTag + `-` + p1 + `-` + p2;
+    }
+
+    // =========================================================================
+    // RENDERING
+    // =========================================================================
+    function renderAll() {
+      renderKpis();
+      renderMatrix();
+      renderStage();
+      if (document.getElementById(`report-panel`) && document.getElementById(`report-panel`).classList.contains(`is-open`)) {
+        renderReport();
+      }
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function renderKpis() {
+      const s = computeStats();
+      const elTotalDone = document.getElementById(`kpi-total-done`);
+      const elTotalAcc = document.getElementById(`kpi-total-acc`);
+      if (elTotalDone) elTotalDone.textContent = s.totalDone + ` / 120`;
+      if (elTotalAcc) elTotalAcc.textContent = `Đúng: ` + s.totalCorrect + ` câu (` + s.totalAcc + `%)`;
+
+      for (let p = 1; p <= 3; p++) {
+        const pScore = document.getElementById(`kpi-p` + p + `-score`);
+        const pDone = document.getElementById(`kpi-p` + p + `-done`);
+        const badge = document.getElementById(`tab-badge-` + p);
+        if (pScore) pScore.textContent = s.parts[p].correct + ` / ` + s.parts[p].total;
+        if (pDone) pDone.textContent = `Đã mở khóa: ` + s.parts[p].done + `/` + s.parts[p].total;
+        if (badge) badge.textContent = s.parts[p].done + `/` + s.parts[p].total;
+      }
+    }
+
+    function renderMatrix() {
+      const part = appState.activeTab;
+      const list = getTabQuestions(part);
+      const filtered = getFilteredTabQuestions(part);
+      const curIdx = appState.currentByTab[part] || 0;
+      const currentQ = filtered[curIdx] || null;
+
+      const s = computeStats();
+      const pStat = s.parts[part];
+      const pct = Math.round((pStat.done / pStat.total) * 100);
+
+      const titleEl = document.getElementById(`nav-section-title`);
+      const pctEl = document.getElementById(`nav-progress-pct`);
+      const barEl = document.getElementById(`nav-progress-bar`);
+      if (titleEl) titleEl.textContent = `Phần ` + part + ` · ` + pStat.total + ` câu`;
+      if (pctEl) pctEl.textContent = pct + `%`;
+      if (barEl) barEl.style.width = pct + `%`;
+
+      const matrixEl = document.getElementById(`question-matrix`);
+      if (!matrixEl) return;
+
+      let html = ``;
+      for (let i = 0; i < list.length; i++) {
+        const q = list[i];
+        const a = appState.answers[q.id];
+        let cls = `q-cell`;
+        if (currentQ && currentQ.id === q.id && appState.viewMode === `single`) cls += ` is-current`;
+        if (a && a.unlocked) {
+          cls += a.isCorrect ? ` is-correct` : ` is-wrong`;
+        }
+        html += `<button type="button" class="` + cls + `" onclick="jumpToQuestion(` + part + `, '` + q.id + `')" title="` + q.id + ` — ` + q.topic + `">` + q.num + `</button>`;
+      }
+      matrixEl.innerHTML = html;
+    }
+
+    function buildQuestionCardHtml(q, showNavButtons, indexInFiltered, filteredTotal) {
+      const ans = appState.answers[q.id];
+      const isUnlocked = Boolean(ans && ans.unlocked);
+      const draft = appState.drafts[q.id];
+      const typeLabel = q.type === `mcq` ? `Trắc nghiệm MCQ` : `Điền từ ngắn`;
+
+      let html = `<article class="question-card" id="card-` + q.id + `">`;
+      html += `<div class="q-meta">`;
+      html += `<span class="q-id">` + q.id + ` · CÂU ` + q.num + `</span>`;
+      html += `<div class="q-tags">`;
+      html += `<span class="tag-pill">` + q.topic + `</span>`;
+      html += `<span class="tag-pill">` + typeLabel + `</span>`;
+      html += `</div></div>`;
+
+      html += `<p class="q-prompt">` + escapeHtml(q.prompt) + `</p>`;
+      if (q.eq) {
+        html += `<pre class="chem-eq">` + escapeHtml(q.eq) + `</pre>`;
+      }
+
+      if (q.type === `mcq`) {
+        const letters = [`A`, `B`, `C`, `D`];
+        html += `<div class="options-list" role="radiogroup" aria-label="Các lựa chọn câu ` + q.num + `">`;
+        for (let i = 0; i < q.options.length; i++) {
+          let optCls = `option-btn`;
+          if (isUnlocked) {
+            if (i === q.answer) optCls += ` is-correct-opt`;
+            else if (Number(ans.userInput) === i && !ans.isCorrect) optCls += ` is-wrong-opt`;
+          } else if (draft !== undefined && Number(draft) === i) {
+            optCls += ` is-selected`;
+          }
+          const disabledAttr = isUnlocked ? ` disabled` : ``;
+          let statusIcon = ``;
+          if (isUnlocked && i === q.answer) {
+            statusIcon = `<i data-lucide="check-circle-2" aria-hidden="true" width="18" height="18" style="color: var(--positive);"></i>`;
+          } else if (isUnlocked && Number(ans.userInput) === i && !ans.isCorrect) {
+            statusIcon = `<i data-lucide="x-circle" aria-hidden="true" width="18" height="18" style="color: var(--error);"></i>`;
+          }
+          html += `<button type="button" class="` + optCls + `"` + disabledAttr + ` onclick="selectMcqOption('` + q.id + `', ` + i + `)">`;
+          html += `<span class="option-key">` + letters[i] + `</span>`;
+          html += `<span>` + escapeHtml(q.options[i]) + `</span>`;
+          html += `<span>` + statusIcon + `</span>`;
+          html += `</button>`;
+        }
+        html += `</div>`;
+      } else {
+        const val = isUnlocked ? ans.userInput : (draft !== undefined ? draft : ``);
+        const disabledAttr = isUnlocked ? ` disabled` : ``;
+        html += `<div class="cloze-box">`;
+        html += `<div class="field-group">`;
+        html += `<label class="field-label" for="cloze-` + q.id + `">Nhập câu trả lời của bạn</label>`;
+        html += `<input type="text" id="cloze-` + q.id + `" class="carbon-input" value="` + escapeAttr(val) + `"` + disabledAttr + ` placeholder="Gõ đáp án ngắn vào đây..." oninput="updateClozeDraft('` + q.id + `', this.value)" onkeydown="handleClozeKeydown(event, '` + q.id + `')">`;
+        html += `</div>`;
+        if (q.hint) {
+          html += `<p class="cloze-hint">Gợi ý định dạng: ` + escapeHtml(q.hint) + `</p>`;
+        }
+        html += `</div>`;
+      }
+
+      // Action row
+      html += `<div class="q-actions">`;
+      if (!isUnlocked) {
+        html += `<button type="button" class="btn btn-primary" onclick="submitQuestion('` + q.id + `')">`;
+        html += `<span>Kiểm tra &amp; Mở khóa giải thích</span>`;
+        html += `<i data-lucide="unlock" aria-hidden="true" width="18" height="18"></i>`;
+        html += `</button>`;
+      } else {
+        html += `<span class="q-id" style="color: ` + (ans.isCorrect ? `var(--positive)` : `var(--error)`) + `;">`;
+        html += ans.isCorrect ? `ĐÃ MỞ KHÓA · CHÍNH XÁC` : `ĐÃ MỞ KHÓA · CẦN ÔN LẠI`;
+        html += `</span>`;
+      }
+
+      if (showNavButtons) {
+        const prevDis = indexInFiltered <= 0 ? ` disabled` : ``;
+        const nextDis = indexInFiltered >= filteredTotal - 1 ? ` disabled` : ``;
+        html += `<div class="q-nav-pair">`;
+        html += `<button type="button" class="btn btn-ghost"` + prevDis + ` onclick="stepQuestion(-1)"><i data-lucide="arrow-left" aria-hidden="true" width="16" height="16"></i><span>Câu trước</span></button>`;
+        html += `<button type="button" class="btn btn-ghost"` + nextDis + ` onclick="stepQuestion(1)"><span>Câu tiếp</span><i data-lucide="arrow-right" aria-hidden="true" width="16" height="16"></i></button>`;
+        html += `</div>`;
+      }
+      html += `</div>`;
+
+      // Lock banner OR Unlocked Explanation
+      if (!isUnlocked) {
+        html += `<div class="lock-banner">`;
+        html += `<i data-lucide="lock" aria-hidden="true" width="20" height="20"></i>`;
+        html += `<div><strong>Đáp án và giải thích chi tiết đang bị khóa 100%.</strong> Hãy chọn hoặc điền đáp án rồi bấm <em>“Kiểm tra &amp; Mở khóa giải thích”</em> để xem lời giải chuẩn Cambridge 9701.</div>`;
+        html += `</div>`;
+      } else {
+        const expCls = `explanation-panel ` + (ans.isCorrect ? `is-right` : `is-wrong`);
+        const statusCls = `exp-status ` + (ans.isCorrect ? `right` : `wrong`);
+        html += `<div class="` + expCls + `">`;
+        html += `<div class="` + statusCls + `">`;
+        html += `<i data-lucide="` + (ans.isCorrect ? `check-circle-2` : `alert-circle`) + `" aria-hidden="true" width="16" height="16"></i>`;
+        html += `<span>` + (ans.isCorrect ? `Chính xác` : `Chưa chính xác`) + `</span>`;
+        html += `</div>`;
+        html += `<p class="exp-answer-line">Đáp án chuẩn: ` + escapeHtml(formatCorrectAnswerDisplay(q)) + `</p>`;
+        html += `<p class="exp-detail">` + escapeHtml(q.explain) + `</p>`;
+        html += `</div>`;
+      }
+
+      html += `</article>`;
+      return html;
+    }
+
+    function renderStage() {
+      const part = appState.activeTab;
+      const filtered = getFilteredTabQuestions(part);
+      const singleHost = document.getElementById(`single-question-host`);
+      const listHost = document.getElementById(`list-question-host`);
+      if (!singleHost || !listHost) return;
+
+      if (filtered.length === 0) {
+        const emptyHtml = `<div class="layer"><p style="margin:0; font-weight:600;">Không có câu hỏi nào khớp bộ lọc hiện tại.</p><p style="margin:6px 0 12px 0; color:var(--on-surface-variant);">Bạn có thể chuyển sang bộ lọc “Tất cả” để tiếp tục luyện tập.</p><button type="button" class="btn btn-secondary" onclick="setFilter('all')">Hiển thị tất cả câu hỏi</button></div>`;
+        singleHost.innerHTML = emptyHtml;
+        listHost.innerHTML = emptyHtml;
+        singleHost.style.display = appState.viewMode === `single` ? `block` : `none`;
+        listHost.style.display = appState.viewMode === `list` ? `flex` : `none`;
+        return;
+      }
+
+      if (appState.viewMode === `single`) {
+        singleHost.style.display = `block`;
+        listHost.style.display = `none`;
+        let idx = appState.currentByTab[part] || 0;
+        if (idx >= filtered.length) idx = filtered.length - 1;
+        if (idx < 0) idx = 0;
+        appState.currentByTab[part] = idx;
+        singleHost.innerHTML = buildQuestionCardHtml(filtered[idx], true, idx, filtered.length);
+      } else {
+        singleHost.style.display = `none`;
+        listHost.style.display = `flex`;
+        let listHtml = ``;
+        for (let i = 0; i < filtered.length; i++) {
+          listHtml += buildQuestionCardHtml(filtered[i], false, i, filtered.length);
+        }
+        listHost.innerHTML = listHtml;
+      }
+    }
+
+    function renderReport() {
+      const s = computeStats();
+      const vCode = generateVerificationCode(s);
+      const titleEl = document.getElementById(`report-student-title`);
+      const codeEl = document.getElementById(`report-verify-code`);
+      const timeEl = document.getElementById(`report-timestamp`);
+      const gradeEl = document.getElementById(`report-total-grade`);
+      const bodyEl = document.getElementById(`report-breakdown-body`);
+      const recEl = document.getElementById(`report-recommendation`);
+
+      if (titleEl) titleEl.textContent = `Học sinh: ` + (appState.studentName && appState.studentName.trim() ? appState.studentName.trim() : `Chưa nhập tên`);
+      if (codeEl) codeEl.textContent = vCode;
+      if (timeEl) timeEl.textContent = `Thời gian xuất: ` + new Date().toLocaleString(`vi-VN`);
+      if (gradeEl) gradeEl.textContent = s.totalCorrect + ` / 120 (` + s.overallPct + `%)`;
+
+      if (bodyEl) {
+        let rows = ``;
+        for (let p = 1; p <= 3; p++) {
+          const ps = s.parts[p];
+          const acc = ps.done > 0 ? ((ps.correct / ps.done) * 100).toFixed(1) + `%` : `0.0%`;
+          rows += `<tr>`;
+          rows += `<td>` + escapeHtml(ps.name) + `</td>`;
+          rows += `<td class="num-cell">` + ps.total + `</td>`;
+          rows += `<td class="num-cell">` + ps.done + `</td>`;
+          rows += `<td class="num-cell">` + ps.correct + `</td>`;
+          rows += `<td class="num-cell">` + acc + `</td>`;
+          rows += `</tr>`;
+        }
+        rows += `<tr style="font-weight: 600;">`;
+        rows += `<td>TỔNG CỘNG CHƯƠNG HYDROCARBONS</td>`;
+        rows += `<td class="num-cell">120</td>`;
+        rows += `<td class="num-cell">` + s.totalDone + `</td>`;
+        rows += `<td class="num-cell">` + s.totalCorrect + `</td>`;
+        rows += `<td class="num-cell">` + s.totalAcc + `%</td>`;
+        rows += `</tr>`;
+        bodyEl.innerHTML = rows;
+      }
+
+      if (recEl) {
+        if (s.totalDone === 0) {
+          recEl.textContent = `Bạn chưa hoàn thành câu hỏi nào. Hãy luyện tập lần lượt Phần 1 (Alkane), Phần 2 (Alkene) và Phần 3 (Nhận biết) rồi xuất lại báo cáo.`;
+        } else {
+          const weak = [];
+          if (s.parts[1].done > 0 && s.parts[1].correct / s.parts[1].done < 0.75) weak.push(`Cơ chế thế gốc tự do, cháy và crackinh Alkane (Phần 1)`);
+          if (s.parts[2].done > 0 && s.parts[2].correct / s.parts[2].done < 0.75) weak.push(`Cộng electrophile, độ bền carbocation (+I), Markovnikov và KMnO₄ (Phần 2)`);
+          if (s.parts[3].done > 0 && s.parts[3].correct / s.parts[3].done < 0.75) weak.push(`Nhận biết nước Br₂/KMnO₄, lai hóa sp³/sp² và chuyển hóa đa bước (Phần 3)`);
+          if (weak.length === 0) {
+            recEl.textContent = `Kết quả rất tốt! Độ chính xác đạt ` + s.totalAcc + `% trên ` + s.totalDone + ` câu đã mở khóa. Tiếp tục hoàn thành nốt các câu còn lại (nếu có) và ôn lại các phương trình viết tay trên giấy thi 9701.`;
+          } else {
+            recEl.textContent = `Độ chính xác hiện tại: ` + s.totalAcc + `%. Nên sử dụng bộ lọc “Làm sai” để ôn tập kỹ lại các mảng: ` + weak.join(`; `) + `.`;
+          }
+        }
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, `&amp;`)
+        .replace(/</g, `&lt;`)
+        .replace(/>/g, `&gt;`)
+        .replace(/"/g, `&quot;`);
+    }
+
+    function escapeAttr(str) {
+      return escapeHtml(str).replace(/'/g, `&#39;`);
+    }
+
+    // =========================================================================
+    // INIT & BOOTSTRAP
+    // =========================================================================
+    async function initApp() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            appState = Object.assign(JSON.parse(JSON.stringify(DEFAULT_STATE)), saved);
+            if (!appState.currentByTab) appState.currentByTab = { 1: 0, 2: 0, 3: 0 };
+            if (!appState.answers) appState.answers = {};
+            if (!appState.drafts) appState.drafts = {};
+          }
+        }
+      } catch (e) {
+        // Fallback silently to default state
+      }
+
+      const nameInput = document.getElementById(`student-name-input`);
+      if (nameInput && appState.studentName) {
+        nameInput.value = appState.studentName;
+      }
+
+      // Sync tab buttons & filter chips with loaded state
+      switchTab(appState.activeTab || 1);
+      setFilter(appState.filter || `all`);
+      setViewMode(appState.viewMode || `single`);
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    initApp();
+  </script>
+</body>
+</html>
